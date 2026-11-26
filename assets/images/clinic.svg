@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340">
+<ellipse cx="340" cy="334" rx="260" ry="7" fill="#1B2230" opacity=".07"/>
+<!-- tree -->
+<rect x="104" y="236" width="12" height="98" rx="5" fill="#8B6A4E"/>
+<circle cx="110" cy="210" r="52" fill="#8DBF9A"/>
+<circle cx="82" cy="244" r="32" fill="#7CB08A"/>
+<circle cx="140" cy="240" r="28" fill="#9CCBA8"/>
+<!-- building -->
+<rect x="200" y="122" width="300" height="212" rx="16" fill="#fff"/>
+<rect x="470" y="122" width="30" height="212" rx="0" fill="#F1EEF8"/>
+<path d="M180 132 L350 40 L520 132 Z" fill="#E07A5F"/>
+<rect x="178" y="124" width="344" height="14" rx="7" fill="#C9644B"/>
+<!-- roof sign -->
+<circle cx="350" cy="94" r="29" fill="#fff"/>
+<rect x="342" y="78" width="16" height="32" rx="3" fill="#2A8C5F"/>
+<rect x="334" y="86" width="32" height="16" rx="3" fill="#2A8C5F"/>
+<path d="M404 58 C398 52 392 55 392 60 C392 66 404 72 404 72 C404 72 416 66 416 60 C416 55 410 52 404 58Z" fill="#F4A6B8"/>
+<!-- windows -->
+<g>
+<rect x="228" y="158" width="72" height="58" rx="10" fill="#BFD8E8"/>
+<path d="M264 158 V216 M228 187 H300" stroke="#fff" stroke-width="4"/>
+<rect x="400" y="158" width="72" height="58" rx="10" fill="#BFD8E8"/>
+<path d="M436 158 V216 M400 187 H472" stroke="#fff" stroke-width="4"/>
+<rect x="224" y="216" width="80" height="11" rx="5.5" fill="#8B6A4E"/>
+<rect x="396" y="216" width="80" height="11" rx="5.5" fill="#8B6A4E"/>
+<g fill="#F4A6B8"><circle cx="238" cy="212" r="6"/><circle cx="264" cy="210" r="6"/><circle cx="290" cy="212" r="6"/><circle cx="410" cy="212" r="6"/><circle cx="436" cy="210" r="6"/><circle cx="462" cy="212" r="6"/></g>
+<g fill="#FFC857"><circle cx="251" cy="213" r="4.5"/><circle cx="277" cy="213" r="4.5"/><circle cx="423" cy="213" r="4.5"/><circle cx="449" cy="213" r="4.5"/></g>
+</g>
+<!-- awning -->
+<path d="M296 236 H404 L412 258 H288 Z" fill="#2A8C5F"/>
+<path d="M314 236 H332 L334 258 H314 Z M350 236 H368 L372 258 H352 Z M386 236 H404 L410 258 H392 Z" fill="#fff" opacity=".9"/>
+<!-- door + steps -->
+<rect x="318" y="258" width="64" height="76" rx="10" fill="#8F7FC0"/>
+<circle cx="350" cy="280" r="10" fill="#BFD8E8"/>
+<circle cx="372" cy="306" r="4" fill="#fff"/>
+<rect x="306" y="328" width="88" height="8" rx="3" fill="#D9D2E8"/>
+<!-- open sign -->
+<rect x="410" y="270" width="54" height="34" rx="8" fill="#2A8C5F"/>
+<g fill="#fff"><ellipse cx="437" cy="292" rx="7" ry="5.5"/><ellipse cx="428" cy="284" rx="2.6" ry="3.4"/><ellipse cx="434" cy="280" rx="2.6" ry="3.4"/><ellipse cx="440" cy="280" rx="2.6" ry="3.4"/><ellipse cx="446" cy="284" rx="2.6" ry="3.4"/></g>
+<!-- bushes -->
+<circle cx="214" cy="324" r="22" fill="#7CB08A"/><circle cx="240" cy="330" r="16" fill="#8DBF9A"/>
+<circle cx="486" cy="324" r="22" fill="#7CB08A"/><circle cx="462" cy="330" r="16" fill="#8DBF9A"/>
+<!-- paw trail to the door -->
+<g fill="#1B2230" opacity=".22">
+<g transform="translate(560 318)"><ellipse cx="0" cy="6" rx="8" ry="6.5"/><ellipse cx="-9" cy="-3" rx="2.8" ry="3.6"/><ellipse cx="-3" cy="-8" rx="2.8" ry="3.6"/><ellipse cx="4" cy="-8" rx="2.8" ry="3.6"/><ellipse cx="10" cy="-3" rx="2.8" ry="3.6"/></g>
+<g transform="translate(526 330) scale(.85)"><ellipse cx="0" cy="6" rx="8" ry="6.5"/><ellipse cx="-9" cy="-3" rx="2.8" ry="3.6"/><ellipse cx="-3" cy="-8" rx="2.8" ry="3.6"/><ellipse cx="4" cy="-8" rx="2.8" ry="3.6"/><ellipse cx="10" cy="-3" rx="2.8" ry="3.6"/></g>
+</g>
+</svg>

@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our story — Feeds the Good</title>
+<meta name="description" content="Natural food and little extras for dogs, cats and rabbits. Real ingredients, no fillers, delivered to your door.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Feeds the Good — Natural Food for Dogs, Cats &amp; Rabbits">
+<meta property="og:description" content="Real ingredients, no fillers. Food and little extras for dogs, cats and rabbits.">
+<meta property="og:image" content="assets/images/favicon.svg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body data-page="about" class="intro-pending bg-white font-sans text-ink antialiased min-h-screen overflow-x-clip">
+
+<!-- Scroll progress -->
+<div id="progress" class="fixed left-0 top-0 z-[95] h-[4px] w-full bg-brand origin-left scale-x-0 pointer-events-none" aria-hidden="true"></div>
+
+<!-- Floating pill nav (appears after the hero) -->
+<nav id="pill" aria-label="Sections" class="pill fixed left-1/2 top-4 z-40 hidden md:flex items-center gap-1 p-1.5 pl-2 rounded-full bg-white/85 backdrop-blur-md shadow-[0_14px_40px_-16px_rgba(27,34,48,.35)] border border-white">
+  <a href="index.html" class="grid place-items-center w-10 h-10 rounded-full bg-ink mr-1" aria-label="Back to top"><img src="assets/images/paw.svg" width="40" height="40" alt="" class="w-5 h-5"></a>
+  <div class="relative flex items-center" id="pillLinks">
+    <span id="pillInd" class="absolute top-0 h-full rounded-full bg-ink transition-all duration-300 ease-out opacity-0" aria-hidden="true"></span>
+    <a href="index.html#pets" data-spy="pets" class="pill-link">Pets</a>
+    <a href="shop.html" data-spy="range" class="pill-link">Food</a>
+    <a href="index.html#how" data-spy="how" class="pill-link">How it works</a>
+    <a href="index.html#calculator" data-spy="calculator" class="pill-link">Portions</a>
+    <a href="index.html#bowl" data-spy="bowl" class="pill-link">Ingredients</a>
+    <a href="index.html#faq" data-spy="faq" class="pill-link">FAQ</a>
+    <a href="#about" data-spy="about" class="pill-link">About</a>
+  </div>
+  <button id="pillCart" type="button" aria-label="Open cart" class="relative ml-1 grid place-items-center w-10 h-10 rounded-full bg-brand text-white transition hover:scale-105">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span id="pillCount" class="absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1 rounded-full bg-ink text-white text-[14px] grid place-items-center scale-0 transition-transform">0</span>
+  </button>
+</nav>
+
+<!-- Mobile top nav (the floating pill above is desktop-only) -->
+<div id="mNav" class="md:hidden fixed left-3 top-3 z-40">
+  <div class="flex w-fit items-center gap-1.5 p-1.5 pr-4 rounded-full bg-white/90 backdrop-blur-md border border-line shadow-sm">
+    <a href="index.html" aria-label="Back to top" class="grid place-items-center w-10 h-10 rounded-full bg-ink"><img src="assets/images/paw.svg" alt="" class="w-5 h-5"></a>
+    <button id="mMenuBtn" type="button" aria-expanded="false" aria-controls="mMenu" class="flex items-center gap-1.5 pl-1.5 text-[20px] text-ink">Menu
+      <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>
+    </button>
+  </div>
+  <ul id="mMenu" hidden class="mt-2 w-[220px] rounded-2xl bg-white border border-line shadow-menu p-2 text-[21px]">
+    <li><a href="index.html#pets" class="block px-4 py-2.5 rounded-xl active:bg-page">Pets</a></li>
+    <li><a href="shop.html" class="block px-4 py-2.5 rounded-xl active:bg-page">Food</a></li>
+    <li><a href="index.html#how" class="block px-4 py-2.5 rounded-xl active:bg-page">How it works</a></li>
+    <li><a href="index.html#calculator" class="block px-4 py-2.5 rounded-xl active:bg-page">Portions</a></li>
+    <li><a href="index.html#bowl" class="block px-4 py-2.5 rounded-xl active:bg-page">Ingredients</a></li>
+    <li><a href="index.html#faq" class="block px-4 py-2.5 rounded-xl active:bg-page">FAQ</a></li>
+    <li><a href="#about" class="block px-4 py-2.5 rounded-xl active:bg-page">About us</a></li>
+  </ul>
+</div>
+
+<!-- Full-width page: 1288×884 design (2× the shot), scaled to the viewport width on md+ -->
+<div hidden id="frame" class="relative overflow-hidden">
+<div id="canvas" class="relative lg:absolute lg:left-0 lg:top-0 lg:w-[1288px] lg:h-[884px] lg:origin-top-left max-lg:pt-4 md:max-lg:pt-10">
+
+  <!-- Card -->
+  <main id="card" class="relative bg-white lg:absolute lg:inset-0 max-lg:overflow-hidden">
+
+
+    <!-- Hero -->
+    <section aria-labelledby="heroTitle" class="relative z-10 text-center max-lg:pt-24 md:max-lg:pt-40 max-lg:px-5">
+      <p class="text-[19px] max-lg:text-[16px] md:max-lg:text-[19px] tracking-[0.08em] uppercase text-brand lg:absolute lg:inset-x-0 lg:top-[184px] lg:leading-none" data-intro="up" style="--d:.15s">Feeds the Good</p>
+      <h1 id="heroTitle" class="font-hand text-ink text-[98px] leading-[78px] max-lg:text-[clamp(36px,11.5vw,48px)] max-lg:leading-[0.9] md:max-lg:text-[80px] md:max-lg:leading-[70px] max-lg:mt-4 lg:absolute lg:inset-x-0 lg:top-[226px]">
+        <span class="hl" data-intro="line" style="--d:.25s">From <span class="word" data-word="mini">Mini</span> to</span><br>
+        <span class="hl" data-intro="line" style="--d:.38s"><span class="word" data-word="daily">Daily</span> to <span class="word" data-word="special">Special</span></span><br>
+        <span class="hl" data-intro="line" style="--d:.51s">to <span class="word" data-word="nature">Nature</span></span>
+      </h1>
+    </section>
+
+    <!-- Get Started (magnetic) -->
+    <div data-intro="pop" style="--d:.95s" class="relative z-20 max-lg:flex max-lg:justify-center max-lg:mt-7 md:max-lg:mt-10 lg:absolute lg:inset-x-0 lg:top-[496px] lg:pl-[150px] lg:flex lg:justify-center">
+      <button id="cta" type="button"
+        class="cta group relative isolate inline-flex items-center gap-4 h-[60px] max-lg:h-[54px] pl-8 pr-2 rounded-full bg-ink text-white text-[22px] max-lg:text-[20px] overflow-hidden transition-[transform,background-color,box-shadow] duration-300 ease-out hover:bg-[#10151F] hover:shadow-[0_18px_30px_-14px_rgba(27,34,48,.55)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
+        <span class="pointer-events-none">Get started</span>
+        <span aria-hidden="true" class="pointer-events-none grid place-items-center w-11 h-11 max-lg:w-10 max-lg:h-10 rounded-full bg-brand text-white transition-transform duration-300 group-hover:translate-x-0.5">
+          <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h11M11 5l5 5-5 5"/></svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- Bottom area: band + dog + natural -->
+    <div class="relative max-lg:mt-6 max-lg:flex max-lg:flex-col-reverse md:max-lg:flex-row-reverse md:max-lg:items-center md:max-lg:mt-4">
+
+      <section id="natural" data-intro="up" style="--d:1.05s" aria-labelledby="naturalTitle" class="group relative z-10 max-lg:px-6 max-lg:pb-10 max-lg:pt-8 md:max-lg:pt-0 md:max-lg:flex-1 md:max-lg:pb-0 md:max-lg:pr-10 lg:absolute lg:left-[690px] lg:top-[634px]">
+        <a href="index.html#bowl" class="flex items-center">
+          <img src="assets/images/bone.svg" width="48" height="48" alt="" aria-hidden="true" class="w-[44px] h-[44px] transition-transform duration-300 group-hover:rotate-[25deg]">
+          <h2 id="naturalTitle" class="font-hand text-[30px] leading-none ml-[30px] max-lg:ml-3 text-ink">Natural</h2>
+          <svg class="ml-[12px] w-[13px] h-[13px] text-ink transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1.5h7.5V9H9V4.06L2.53 10.53 1.47 9.47 7.94 3H3z"/></svg>
+        </a>
+        <p class="font-hand text-[17px] md:max-lg:text-[19px] leading-[26px] md:max-lg:leading-[29px] text-body w-[340px] max-lg:w-auto max-lg:max-w-[360px] lg:ml-[74px] max-lg:mt-2 mt-[10px]">
+          Natural food made simple.<br class="max-lg:hidden"> Real ingredients and no fillers, for<br class="max-lg:hidden"> dogs, cats and rabbits.
+        </p>
+      </section>
+
+      <div class="relative max-lg:h-[262px] md:max-lg:h-[330px] md:max-lg:w-[52%] md:max-lg:shrink-0 lg:static">
+        <div aria-hidden="true" data-intro="band" style="--d:.3s" class="hero-band absolute bg-sky max-lg:left-0 max-lg:w-[76%] max-lg:rounded-tr-[90px] max-lg:bottom-0 max-lg:h-[170px] md:max-lg:w-[78%] md:max-lg:h-[200px] lg:top-[644px] lg:left-[-3000px] lg:w-[3430px] lg:h-[240px] lg:rounded-tr-[150px]"></div>
+        <svg id="dog" data-intro="rise" style="--d:.6s" viewBox="0 0 340 300" width="340" height="300" role="img" aria-label="Blue cartoon dog climbing out of a hole and looking up" class="dog absolute z-10 w-[336px] h-[298px] max-lg:w-[272px] max-lg:h-[241px] md:max-lg:w-[336px] md:max-lg:h-[298px] max-lg:left-[20px] md:max-lg:left-[40px] max-lg:bottom-0 lg:left-[208px] lg:top-[536px] cursor-pointer select-none">
+          <circle cx="96" cy="204" r="94" fill="#141922"/>
+          <circle cx="86" cy="204" r="78" fill="#0D1118"/>
+          <g class="dx-rise">
+            <g fill="#1268E3" class="dx-body">
+              <path d="M84 190 C84 162 108 152 140 152 L196 152 C200 128 204 100 208 70 L284 66 C276 98 266 130 266 166 C270 178 270 192 268 204 C266 240 252 262 228 264 L118 264 C96 264 84 236 84 190 Z"/>
+              <rect x="176" y="222" width="24" height="76" rx="10"/>
+              <rect x="224" y="222" width="24" height="76" rx="10"/>
+            </g>
+            <path d="M200 200 C206 214 212 220 222 222" fill="none" stroke="#0A4CC2" stroke-width="3" stroke-linecap="round"/>
+            <path d="M199 136 C220 142 250 142 273 134 L270 154 C248 162 222 162 197 154 Z" fill="#2A8C5F"/>
+            <g class="dx-bell"><circle cx="234" cy="170" r="8" fill="#FFC857"/></g>
+            <g class="dx-head">
+              <path d="M206 62 C200 26 230 4 262 6 C284 7 300 9 312 8 L324 32 C312 46 292 62 270 72 C246 82 212 86 206 62 Z" fill="#1268E3"/>
+              <path class="dx-ear" d="M216 38 C190 38 170 70 174 106 C178 128 200 130 212 114 C224 96 230 64 216 38 Z" fill="#0A4CC2"/>
+              <ellipse class="dx-nose" cx="317" cy="18" rx="11" ry="9" transform="rotate(-20 317 18)" fill="#141922"/>
+              <g class="dx-eye"><ellipse cx="228" cy="50" rx="6" ry="7" fill="#141922"/><circle cx="230" cy="47.5" r="1.8" fill="#fff"/></g>
+              <path d="M244 72 C254 78 266 76 274 66" fill="none" stroke="#141922" stroke-width="3" stroke-linecap="round"/>
+              <g fill="#0A3E9E"><circle cx="276" cy="40" r="2"/><circle cx="286" cy="46" r="2"/><circle cx="282" cy="34" r="2"/></g>
+            </g>
+          </g>
+        </svg>
+        <div aria-hidden="true" class="paws max-lg:hidden">
+          <img src="assets/images/pawgray.svg" width="40" height="40" alt="" class="paw absolute w-[22px] h-[22px] left-[618px] top-[798px] -rotate-[20deg]">
+          <img src="assets/images/pawgray.svg" width="40" height="40" alt="" class="paw absolute w-[22px] h-[22px] left-[654px] top-[826px] rotate-[10deg]">
+          <img src="assets/images/pawgray.svg" width="40" height="40" alt="" class="paw absolute w-[22px] h-[22px] left-[612px] top-[860px] -rotate-[20deg]">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Friendly pup peeking over the top edge -->
+  <div aria-hidden="true" data-intro="down" style="--d:.3s" class="cat-band absolute z-30 bg-sky right-0 top-0 w-[150px] h-[78px] rounded-bl-[60px] md:max-lg:w-[240px] md:max-lg:h-[120px] md:max-lg:rounded-bl-[90px] lg:right-auto lg:left-[968px] lg:w-[2400px] lg:h-[150px] lg:rounded-bl-[120px]"></div>
+  <svg viewBox="0 0 240 180" width="240" height="180" role="img" aria-label="Calico cat waving from the top corner" class="peek absolute z-40 h-auto select-none pointer-events-none w-[250px] max-lg:w-[124px] md:max-lg:w-[190px] max-lg:right-2 max-lg:top-0 lg:left-[1010px] lg:top-0">
+    <defs><clipPath id="catHead"><ellipse cx="120" cy="92" rx="72" ry="58"/></clipPath></defs>
+    <g class="d-head" stroke="#1B1F27" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <g class="d-ear d-ear-l"><path d="M52 66 C46 40 54 20 72 6 C90 16 104 32 110 48 Z" fill="#EDA862"/><path d="M68 18 C66 30 66 40 70 50" fill="none" stroke-width="2.2"/></g>
+      <g class="d-ear d-ear-r"><path d="M188 66 C194 40 186 20 168 6 C150 16 136 32 130 48 Z" fill="#3A3D42"/><path d="M174 22 C176 32 176 40 172 48" fill="none" stroke-width="2.2"/></g>
+      <ellipse cx="120" cy="92" rx="72" ry="58" fill="#FBFAF7"/>
+      <g clip-path="url(#catHead)" stroke="none"><path d="M40 20 H118 C112 50 104 76 94 104 H40Z" fill="#EDA862"/><path d="M126 20 H200 V112 H152 C142 80 134 50 126 20Z" fill="#3A3D42"/></g>
+      <ellipse cx="120" cy="92" rx="72" ry="58" fill="none"/>
+      <g class="d-eyes" stroke-width="2.4">
+        <ellipse cx="90" cy="86" rx="16" ry="21" fill="#F2EFC9"/><ellipse cx="94" cy="86" rx="13" ry="19" fill="#0B0B0E"/>
+        <ellipse cx="150" cy="86" rx="16" ry="21" fill="#F2EFC9"/><ellipse cx="146" cy="86" rx="13" ry="19" fill="#0B0B0E"/>
+      </g>
+      <path d="M116 106 Q120 103 124 106 L120 113 Z" fill="#F0B8C4" stroke-width="2"/>
+    </g>
+    <g stroke="#1B1F27" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M82 138 Q120 152 158 138 L158 150 Q120 164 82 150 Z" fill="#2A2D33"/>
+      <circle cx="120" cy="158" r="8" fill="#EBC857"/><path d="M114 158h12" stroke-width="2"/>
+      <g class="d-paw d-paw-l">
+        <path d="M30 178 C26 146 36 116 58 106 C76 100 92 110 92 128 C92 146 82 160 74 178 Z" fill="#FBFAF7"/>
+        <path d="M52 140 C48 130 52 120 62 120 C72 120 74 130 70 138 C66 146 56 148 52 140Z" fill="#F4B8C6" stroke="none"/>
+        <g fill="#F4B8C6" stroke="none"><circle cx="47" cy="124" r="4.2"/><circle cx="58" cy="112" r="4.2"/><circle cx="72" cy="112" r="4.2"/></g>
+      </g>
+      <g class="d-paw d-paw-r"><g transform="translate(240 0) scale(-1 1)">
+        <path d="M30 178 C26 146 36 116 58 106 C76 100 92 110 92 128 C92 146 82 160 74 178 Z" fill="#FBFAF7"/>
+        <path d="M52 140 C48 130 52 120 62 120 C72 120 74 130 70 138 C66 146 56 148 52 140Z" fill="#F4B8C6" stroke="none"/>
+        <g fill="#F4B8C6" stroke="none"><circle cx="47" cy="124" r="4.2"/><circle cx="58" cy="112" r="4.2"/><circle cx="72" cy="112" r="4.2"/></g>
+      </g></g>
+    </g>
+  </svg>
+
+</div>
+</div>
+
+<!-- ============ Section 2: Community / pets ============ -->
+<section hidden id="pets" aria-labelledby="petsTitle" class="relative bg-white pt-[clamp(32px,5vw,72px)] pb-[clamp(56px,8vw,120px)]">
+  <h2 id="petsTitle" class="sr-only">For every pet</h2>
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(200px,24%)] gap-x-[clamp(32px,6vw,88px)] gap-y-[clamp(20px,3vw,40px)]">
+
+    <!-- Tabs (right column on desktop, scrollable row on mobile) -->
+    <nav aria-label="Pet type" class="md:col-start-2 md:row-start-1 md:pt-[clamp(40px,8vw,128px)]">
+      <ul role="tablist" id="petTabs" class="flex md:flex-col gap-x-6 max-[400px]:gap-x-4 gap-y-[clamp(14px,1.9vw,26px)] overflow-x-auto no-scrollbar max-md:-mx-4 max-md:px-4 font-serif text-[clamp(24px,2.8vw,40px)] leading-[1.15]">
+        <li role="presentation"><button role="tab" id="tab-dogs" data-tab="dogs" aria-selected="true" aria-controls="petCard" class="pet-tab">Dogs</button></li>
+        <li role="presentation"><button role="tab" id="tab-cats" data-tab="cats" aria-selected="false" aria-controls="petCard" tabindex="-1" class="pet-tab">Cats</button></li>
+        <li role="presentation"><button role="tab" id="tab-other" data-tab="other" aria-selected="false" aria-controls="petCard" tabindex="-1" class="pet-tab whitespace-nowrap">Rabbits</button></li>
+        <li role="presentation"><button role="tab" id="tab-clinics" data-tab="clinics" aria-selected="false" aria-controls="petCard" tabindex="-1" class="pet-tab">Clinics</button></li>
+      </ul>
+    </nav>
+
+    <!-- Card 1: carousel -->
+    <article id="petCard" role="tabpanel" aria-labelledby="tab-dogs" aria-roledescription="carousel"
+      class="relative overflow-hidden rounded-[clamp(18px,2vw,28px)] bg-[#C9DEEA] transition-colors duration-500 md:col-start-1 md:row-start-1 aspect-[428/230] max-md:aspect-auto max-md:h-[380px]">
+      <div class="relative z-10 p-[clamp(24px,4.4vw,64px)] pr-4">
+        <h3 class="font-serif text-[clamp(34px,4.2vw,60px)] leading-[1.1]">
+          <span id="slideTitle" class="slide-line block text-ink">We’re all in this together,</span>
+          <span id="slideSub" class="slide-line block text-ink/60">including our pets</span>
+        </h3>
+        <a id="petCta" href="shop.html" class="btn-dark mt-[clamp(14px,1.8vw,26px)] inline-flex !h-12 max-md:!h-11">Shop dog food <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="illus-stack absolute inset-0 pointer-events-none" aria-live="polite">
+        <img loading="lazy" decoding="async" data-illus="dogs"    src="assets/images/longdog.svg" width="600" height="364" alt="Long orange dachshund with polka dots wearing a party hat" class="illus is-on absolute right-[11%] bottom-0 w-[65%] max-md:w-[100%] max-md:right-[0%]">
+        <img loading="lazy" decoding="async" data-illus="cats"    src="assets/images/cat.svg" width="600" height="340"     alt="Purple cartoon cat lying down with its tail curled" class="illus absolute right-[8%] bottom-0 w-[62%] max-md:w-[110%] max-md:right-[-12%]">
+        <img loading="lazy" decoding="async" data-illus="other"   src="assets/images/rabbit.svg" width="600" height="340"  alt="White cartoon rabbit next to a carrot" class="illus absolute right-[10%] bottom-0 w-[60%] max-md:w-[110%] max-md:right-[-12%]">
+        <img loading="lazy" decoding="async" data-illus="clinics" src="assets/images/clinic.svg" width="600" height="340"  alt="Friendly pet clinic building with a cross on the roof" class="illus absolute right-[8%] bottom-0 w-[60%] max-md:w-[110%] max-md:right-[-10%]">
+      </div>
+
+
+      <!-- Dots -->
+      <div id="dots" role="tablist" aria-label="Slides" class="absolute z-10 left-[clamp(24px,4.4vw,64px)] bottom-[clamp(18px,3.4vw,48px)] flex items-center gap-[clamp(8px,1vw,14px)]"></div>
+
+    </article>
+
+    <!-- Card 2 -->
+    <article class="relative overflow-hidden rounded-[clamp(18px,2vw,28px)] bg-[#F3E5B5] md:col-start-1 md:row-start-2 aspect-[428/230] max-md:aspect-auto max-md:h-[380px] group">
+      <div class="relative z-10 p-[clamp(24px,4.4vw,64px)]">
+        <h3 class="font-serif text-[clamp(34px,4.2vw,60px)] leading-[1.1]">
+          <span class="block text-ink">Food and little extras</span>
+          <span class="block text-[#1F6B45]">for every pet</span>
+        </h3>
+        <a href="shop.html" class="inline-flex items-center gap-2 mt-[clamp(16px,2vw,28px)] text-[clamp(19px,1.4vw,21px)] text-ink border-b-2 border-ink/80 pb-0.5 transition-colors hover:text-[#1F7449] hover:border-[#1F7449]">Shop now <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">→</span></a>
+      </div>
+      <img loading="lazy" decoding="async" src="assets/images/person.svg" width="300" height="300" alt="Smiling person with glasses" class="absolute bottom-0 right-[8%] w-[32%] max-md:w-[56%] max-md:right-[8%]">
+    </article>
+
+    <!-- Tip card -->
+    <aside id="tipWrap" aria-label="Care tip" class="md:col-start-2 md:row-start-2 md:pt-[clamp(8px,1.4vw,20px)] transition-opacity duration-300">
+      <div class="border border-line rounded-[clamp(12px,1.2vw,16px)] p-[clamp(14px,1.4vw,20px)]">
+        <div class="flex items-center gap-2.5"><span id="tipIcon" class="tip-ic" aria-hidden="true"></span><p id="tipTitle" class="text-[clamp(19px,1.5vw,22px)] text-ink">Dog Care</p><span id="tipCount" class="ml-auto text-[16px] text-muted"></span></div>
+        <p id="tipText" class="mt-1.5 text-[clamp(16px,1.2vw,18px)] leading-[1.4] text-body/80">Learn more to provide the best care for your canine companion.</p>
+      </div>
+      <div class="flex justify-end gap-3 mt-[clamp(14px,1.6vw,22px)]">
+        <button id="tipClose" type="button" data-magnetic aria-label="Dismiss tip" class="w-[clamp(36px,2.8vw,42px)] h-[clamp(36px,2.8vw,42px)] grid place-items-center rounded-full border border-line text-ink transition hover:bg-[#F3F4F7]">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>
+        </button>
+        <button id="tipNext" type="button" data-magnetic aria-label="Next tip" class="w-[clamp(36px,2.8vw,42px)] h-[clamp(36px,2.8vw,42px)] grid place-items-center rounded-full bg-ink text-white transition hover:bg-[#1F7449]">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
+        </button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ Section 3: Food range ============ -->
+<section hidden id="range" aria-labelledby="rangeTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)]">
+    <div class="reveal flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+      <div>
+        <p class="eyebrow">The shop</p>
+        <h2 id="rangeTitle" class="h-display mt-3">Food &amp; little extras</h2>
+      </div>
+      <div role="group" aria-label="Filter by pet or type" id="rangeFilters" class="flex gap-2.5 max-lg:overflow-x-auto no-scrollbar max-lg:-mx-4 max-lg:px-4 max-lg:pb-1">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filter="dog" aria-pressed="false">Dogs</button>
+        <button type="button" class="chip" data-filter="cat" aria-pressed="false">Cats</button>
+        <button type="button" class="chip" data-filter="rabbit" aria-pressed="false">Rabbits</button>
+        <button type="button" class="chip" data-filter="acc" aria-pressed="false">Accessories</button>
+      </div>
+    </div>
+    <div id="productGrid" class="product-rail mt-[clamp(28px,4vw,56px)] grid sm:grid-cols-2 lg:grid-cols-4 gap-[clamp(16px,2vw,28px)]"></div>
+    <div id="railDots" class="rail-dots sm:hidden" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- Marquee ribbon -->
+<div hidden class="overflow-hidden py-3 -my-3"><div class="marquee relative bg-sky py-5 mb-[clamp(56px,8vw,120px)] overflow-hidden -rotate-[1.2deg] scale-[1.02]" aria-label="Real ingredients, vet approved, no fillers, gently cooked, delivered fresh">
+  <div class="mq-track" aria-hidden="true"><div class="mq-group"><span class="mq-item">Real ingredients</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Vet approved</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">No fillers</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Gently cooked</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Delivered fresh</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Made for every pet</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg></div><div class="mq-group"><span class="mq-item">Real ingredients</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Vet approved</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">No fillers</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Gently cooked</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Delivered fresh</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg><span class="mq-item">Made for every pet</span><svg class="mq-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg></div></div>
+</div></div>
+
+<!-- ============ Shop teaser (home) ============ -->
+<section hidden id="shopTeaser" aria-labelledby="teaserTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)]">
+    <div class="reveal rounded-[clamp(22px,2.4vw,36px)] bg-[#F9D9CC] px-[clamp(24px,4.4vw,64px)] py-[clamp(32px,4.6vw,64px)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+      <div>
+        <p class="eyebrow">The shop</p>
+        <h2 id="teaserTitle" class="font-serif text-[clamp(36px,4.2vw,60px)] leading-[1.1] mt-3">Food &amp; little extras</h2>
+        <p class="text-[clamp(19px,1.5vw,22px)] text-body/80 mt-3 max-w-[460px]">Natural food for dogs, cats and rabbits, plus collars, bowls, toys and beds they will love.</p>
+        <div class="mt-5 flex flex-wrap gap-2.5" aria-label="Shop by pet">
+          <a href="shop.html?f=dog" class="chip chip-light">Dogs</a><a href="shop.html?f=cat" class="chip chip-light">Cats</a><a href="shop.html?f=rabbit" class="chip chip-light">Rabbits</a><a href="shop.html?f=acc" class="chip chip-light">Accessories</a>
+        </div>
+        <a href="shop.html" class="btn-dark mt-6 inline-flex">Shop food &amp; accessories <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="flex items-end justify-center gap-3 sm:gap-5" aria-hidden="true">
+        <img src="assets/images/bag-meadow.svg" alt="" class="w-[22%] max-w-[110px] lg:w-[110px] -rotate-6" loading="lazy">
+        <img src="assets/images/bag-daily.svg" alt="" class="w-[26%] max-w-[130px] lg:w-[130px] relative -top-3" loading="lazy">
+        <img src="assets/images/bag-purr.svg" alt="" class="w-[22%] max-w-[110px] lg:w-[110px] rotate-6" loading="lazy">
+        <img src="assets/images/acc-bowl.svg" alt="" class="hidden sm:block w-[22%] max-w-[110px] lg:w-[110px] rotate-12" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 4: How it works ============ -->
+<section hidden id="how" aria-labelledby="howTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+ <div class="how-track">
+  <i class="how-snap" style="top:0" aria-hidden="true"></i><i class="how-snap" style="top:75vh" aria-hidden="true"></i><i class="how-snap" style="top:150vh" aria-hidden="true"></i>
+ <div class="how-sticky">
+  <div class="mx-auto w-full max-w-[1288px] px-[clamp(16px,3.6vw,46px)]">
+    <div class="how-card reveal relative overflow-hidden rounded-[clamp(22px,2.4vw,36px)] bg-[#F3E5B5] px-[clamp(20px,4.4vw,64px)] py-[clamp(40px,6vw,88px)]">
+      <img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" aria-hidden="true" class="absolute w-[46px] right-[6%] top-[12%] rotate-[24deg] opacity-70">
+      <img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" aria-hidden="true" class="absolute w-[34px] right-[11%] top-[24%] rotate-[10deg] opacity-50">
+      <div class="text-center max-w-[720px] mx-auto">
+        <p class="eyebrow">How it works</p>
+        <h2 id="howTitle" class="h-display mt-3">Dinner, sorted in<br class="hidden sm:block"> three happy steps</h2>
+      </div>
+
+      <div class="relative mt-[clamp(36px,5vw,72px)]">
+        <div class="hidden md:block absolute left-[12%] top-[70px] w-[76%] h-[80px]" aria-hidden="true" id="howPathBox">
+          <svg class="absolute inset-0 w-full h-full overflow-visible" viewBox="0 0 800 80" preserveAspectRatio="none">
+            <defs><mask id="howMask" maskUnits="userSpaceOnUse" x="-20" y="-40" width="840" height="160"><path id="howMaskPath" d="M0 40 C120 -10 240 90 400 40 C560 -10 680 90 800 40" fill="none" stroke="#fff" stroke-width="14" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0"/></mask></defs>
+            <path d="M0 40 C120 -10 240 90 400 40 C560 -10 680 90 800 40" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
+            <path id="howPath" class="draw-path" mask="url(#howMask)" d="M0 40 C120 -10 240 90 400 40 C560 -10 680 90 800 40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+          </svg>
+          <span id="howDot" class="how-dot"><svg viewBox="0 0 24 24" fill="currentColor"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg></span>
+        </div>
+        <ol class="relative grid md:grid-cols-3 gap-[clamp(20px,3vw,44px)]">
+          <li class="step group">
+            <div class="step-art bg-[#C9DEEA]"><img loading="lazy" decoding="async" src="assets/images/step1.svg" width="200" height="160" alt="Clipboard with a pet profile and a check mark" class="w-[78%]"></div>
+            <span class="step-num"><b>1</b><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>
+            <h3 class="text-[clamp(26px,2.4vw,34px)] leading-tight mt-5">Tell us about your pet</h3>
+            <p class="text-body/80 text-[19px] leading-snug mt-2 max-w-[300px] mx-auto">Dog, cat or rabbit, plus size, age and how many zoomies a day. It takes about a minute.</p>
+          </li>
+          <li class="step group">
+            <div class="step-art bg-[#F9D9CC]"><img loading="lazy" decoding="async" src="assets/images/step2.svg" width="200" height="160" alt="Steaming cooking pot with a paw print" class="w-[78%]"></div>
+            <span class="step-num"><b>2</b><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>
+            <h3 class="text-[clamp(26px,2.4vw,34px)] leading-tight mt-5">We cook it fresh</h3>
+            <p class="text-body/80 text-[19px] leading-snug mt-2 max-w-[300px] mx-auto">Real meat, veggies and hay, gently made in small batches. Nothing artificial.</p>
+          </li>
+          <li class="step group">
+            <div class="step-art bg-[#D6EADC]"><img loading="lazy" decoding="async" src="assets/images/step3.svg" width="200" height="160" alt="Delivery box with a heart" class="w-[78%]"></div>
+            <span class="step-num"><b>3</b><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>
+            <h3 class="text-[clamp(26px,2.4vw,34px)] leading-tight mt-5">Delivered to your door</h3>
+            <p class="text-body/80 text-[19px] leading-snug mt-2 max-w-[300px] mx-auto">Food and little extras, pre-portioned on your schedule. Pause or skip whenever you like.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="text-center mt-[clamp(32px,4vw,56px)]">
+        <div class="how-progress mx-auto mb-6 max-w-[260px]" aria-hidden="true">
+          <div class="flex justify-between text-[17px] text-ink/60"><span>Scroll to follow along</span><span id="howStepTxt">1 / 3</span></div>
+          <div class="mt-2 h-2 rounded-full bg-white/70 overflow-hidden"><div id="howBar" class="h-full w-0 rounded-full bg-brand"></div></div>
+        </div>
+        <a href="index.html#calculator" data-magnetic class="btn-dark">Work out portions <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+ </div>
+ </div>
+</section>
+
+<!-- ============ Section 5: Portion calculator ============ -->
+<section hidden id="calculator" aria-labelledby="calcTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] grid lg:grid-cols-[1.05fr_1fr] gap-[clamp(28px,5vw,80px)] items-center">
+    <div class="reveal">
+      <p class="eyebrow">Portion calculator</p>
+      <h2 id="calcTitle" class="h-display mt-3">How much should <span id="calcNameOut" class="text-brand">your dog</span> eat?</h2>
+
+      <form id="calcForm" class="mt-[clamp(24px,3vw,40px)] space-y-7" onsubmit="return false">
+        <div>
+          <label for="dogName" class="calc-label">Your dog’s name</label>
+          <input id="dogName" type="text" maxlength="18" placeholder="e.g. Bruno" autocomplete="off"
+            class="mt-2 w-full max-w-[360px] h-12 px-5 rounded-full bg-[#F3F4F7] text-[20px] outline-none border-2 border-transparent focus:border-brand transition">
+        </div>
+        <div>
+          <div class="flex items-baseline justify-between max-w-[460px]">
+            <label for="dogWeight" class="calc-label">Weight</label>
+            <output id="weightOut" for="dogWeight" class="text-[24px] text-ink">12 kg</output>
+          </div>
+          <input id="dogWeight" type="range" min="1" max="60" value="12" class="range mt-3 w-full max-w-[460px]">
+          <div class="flex justify-between max-w-[460px] text-muted text-[15px] mt-1"><span>1 kg</span><span>60 kg</span></div>
+        </div>
+        <fieldset>
+          <legend class="calc-label">Age</legend>
+          <div class="seg seg-3 mt-2" data-group="age">
+            <button type="button" data-v="puppy" aria-pressed="false">Puppy</button>
+            <button type="button" data-v="adult" aria-pressed="true" class="is-on">Adult</button>
+            <button type="button" data-v="senior" aria-pressed="false">Senior</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="calc-label">Activity</legend>
+          <div class="seg seg-3 mt-2" data-group="activity">
+            <button type="button" data-v="lazy" aria-pressed="false"><svg class="seg-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>Relaxed</button>
+            <button type="button" data-v="normal" aria-pressed="true" class="is-on"><svg class="seg-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.6" ry="3.8"/><ellipse cx="6" cy="11" rx="1.9" ry="2.4"/><ellipse cx="9.6" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="7.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="11" rx="1.9" ry="2.4"/></svg>Daily walks</button>
+            <button type="button" data-v="zoomies" aria-pressed="false"><svg class="seg-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2 4 13.5h6.5L9.5 22 20 9.5h-6.5Z"/></svg>Very active</button>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+
+    <div class="reveal relative rounded-[clamp(22px,2.4vw,36px)] bg-[#C9DEEA] p-[clamp(24px,3.6vw,52px)] overflow-hidden" aria-live="polite">
+      <div class="absolute -right-10 -bottom-10 w-[200px] h-[200px] rounded-full bg-white/30 pointer-events-none" aria-hidden="true"></div>
+      <p class="text-[20px] text-ink/70">Daily portion for <span id="calcNameOut2">your dog</span></p>
+      <p class="mt-1 flex items-end gap-2"><span id="gramsOut" class="text-[clamp(72px,8vw,120px)] leading-[0.85] text-ink">0</span><span class="text-[32px] text-ink pb-2">g / day</span></p>
+      <p id="kcalOut" class="mt-3 text-[20px] text-ink/70">≈ 0 kcal</p>
+
+      <div class="mt-6 grid grid-cols-2 gap-3">
+        <div class="bg-white rounded-2xl p-4">
+          <p class="text-muted text-[16px]">Breakfast</p>
+          <p id="mealAm" class="text-[30px] leading-tight">0 g</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4">
+          <p class="text-muted text-[16px]">Dinner</p>
+          <p id="mealPm" class="text-[30px] leading-tight">0 g</p>
+        </div>
+      </div>
+
+      <div class="mt-4 bg-white rounded-2xl p-4 flex flex-wrap items-center gap-x-4 gap-y-3">
+        <img loading="lazy" decoding="async" id="recoImg" src="assets/images/bag-daily.svg" width="240" height="280" alt="Recommended food bag" class="w-[64px] h-[74px] object-contain">
+        <div class="flex-1 min-w-0">
+          <p class="text-muted text-[16px]">We’d recommend</p>
+          <p id="recoName" class="text-[26px] leading-tight">Daily Bowl</p>
+        </div>
+        <button id="recoAdd" type="button" class="btn-orange shrink-0 max-[420px]:w-full">Add to bowl</button>
+      </div>
+      <p class="mt-4 text-[15px] text-ink/60">This is a starting guide. Every dog is different, so check in with your vet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 6: Ingredients ============ -->
+<section hidden id="bowl" aria-labelledby="bowlTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)]">
+    <div class="reveal rounded-[clamp(22px,2.4vw,36px)] bg-[#D6EADC] px-[clamp(20px,4.4vw,64px)] py-[clamp(40px,6vw,80px)] grid lg:grid-cols-[1.15fr_1fr] gap-[clamp(28px,5vw,72px)] items-center">
+      <div class="relative mx-auto w-full max-w-[520px] aspect-square">
+        <div class="absolute inset-[12%] rounded-full border-[3px] border-dashed border-white/80 spin-slow" aria-hidden="true"></div>
+        <img loading="lazy" decoding="async" src="assets/images/bowl.svg" width="320" height="220" alt="Blue dog bowl full of kibble and veggies" class="bowl-img absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[58%]">
+        <div id="ingButtons" role="tablist" aria-label="Ingredients"></div>
+      </div>
+      <div>
+        <p class="eyebrow">What’s in the bowl</p>
+        <h2 id="bowlTitle" class="h-display mt-3">Real food you can actually pronounce</h2>
+        <div id="ingPanel" role="tabpanel" class="mt-7 bg-white rounded-[24px] p-6 shadow-[0_20px_40px_-24px_rgba(27,34,48,.3)]">
+          <div class="flex items-center gap-4">
+            <img loading="lazy" decoding="async" id="ingImg" src="assets/images/ing-chicken.svg" width="64" height="64" alt="" class="w-14 h-14">
+            <div class="flex-1">
+              <p id="ingName" class="text-[34px] leading-none">Chicken</p>
+              <p id="ingTag" class="text-brand text-[18px] mt-1">Lean protein</p>
+            </div>
+            <p class="text-right"><span id="ingPct" class="text-[40px] leading-none">32</span><span class="text-[22px]">%</span></p>
+          </div>
+          <p id="ingText" class="mt-4 text-[20px] leading-snug text-body/80">Builds strong muscles and keeps them active all day.</p>
+          <div class="mt-5 h-3 rounded-full bg-[#EEF1F4] overflow-hidden"><div id="ingBar" class="h-full rounded-full bg-mint transition-[width] duration-700 ease-out" style="width:32%"></div></div>
+        </div>
+        <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[19px] text-ink/80">
+          <li class="flex items-center gap-2"><span class="tick"><svg viewBox="0 0 16 16" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>No fillers</li>
+          <li class="flex items-center gap-2"><span class="tick"><svg viewBox="0 0 16 16" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>No artificial colours</li>
+          <li class="flex items-center gap-2"><span class="tick"><svg viewBox="0 0 16 16" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg></span>Vet approved</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 7: FAQ ============ -->
+<section hidden id="faq" aria-labelledby="faqTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] grid lg:grid-cols-[0.9fr_1.1fr] gap-[clamp(28px,5vw,80px)]">
+    <div class="reveal">
+      <p class="eyebrow">Good questions</p>
+      <h2 id="faqTitle" class="h-display mt-3">Sniffing around for answers?</h2>
+      <p class="text-[21px] text-body/80 mt-4 max-w-[400px]">Quick answers to what people ask most. Still have a question? We reply within one day.</p>
+      <div class="relative mt-8 h-[240px] max-w-[400px] rounded-[28px] bg-[#F9D9CC] overflow-hidden">
+        <img loading="lazy" decoding="async" src="assets/images/cat.svg" width="600" height="340" alt="Purple cartoon cat lying down" class="absolute w-[310px] max-w-[85%] h-auto -left-2 bottom-0 peek">
+        <div class="absolute right-4 top-5 bg-white rounded-2xl rounded-bl-sm px-4 py-2 text-[19px] leading-tight shadow-sm">Ask me<br>anything!</div>
+      </div>
+    </div>
+    <div class="reveal divide-y divide-line border-y border-line" id="faqList">
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="true">How do I switch my dog to natural food?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>Switch slowly over 7–10 days. Mix a little new food into the old food, and add a bit more each day.</p></div></div>
+      </div>
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="false">Can I pause or skip a delivery?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>Yes. Tell us at least 2 days before it ships, and we will pause, skip or move your delivery.</p></div></div>
+      </div>
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="false">Is it suitable for puppies?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>Yes. Our Mini range is made for puppies, with small kibble and extra calcium for strong bones.</p></div></div>
+      </div>
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="false">What if my dog has allergies?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>Try Special Care. It has one protein and few ingredients, so it is gentler on sensitive tummies. Check the ingredient list and ask your vet first.</p></div></div>
+      </div>
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="false">How is the food packed?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>In recyclable, pre-portioned packs inside a plastic-free box. Just open and pour.</p></div></div>
+      </div>
+      <div class="faq">
+        <h3><button type="button" class="faq-q" aria-expanded="false">Do you sell cat and rabbit food?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+        <div class="faq-a"><div><p>Yes. We have two cat foods and two rabbit foods. We also sell bowls, collars, toys, beds and more. Open the Shop to see everything.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 8: Newsletter ============ -->
+<section hidden id="join" aria-labelledby="joinTitle" class="relative bg-sky overflow-hidden">
+  <img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" aria-hidden="true" class="absolute w-[40px] right-[38%] top-[14%] -rotate-12 opacity-70 max-md:hidden">
+  <img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" aria-hidden="true" class="absolute w-[30px] right-[34%] top-[26%] rotate-6 opacity-50 max-md:hidden">
+  <img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" aria-hidden="true" class="absolute w-[36px] left-[44%] bottom-[14%] rotate-[30deg] opacity-60 max-md:hidden">
+  <div class="relative mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] pt-[clamp(56px,7vw,110px)] md:pb-[clamp(56px,7vw,110px)] grid md:grid-cols-[1.2fr_1fr] items-center gap-8">
+    <div class="reveal relative z-10">
+      <p class="eyebrow !text-ink/70">Join the pack</p>
+      <h2 id="joinTitle" class="h-display mt-3">Pet tips and 15% off</h2>
+      <p class="text-[21px] text-ink/70 mt-3 max-w-[480px]">One email a month with tips and offers. Sign up and get 15% off your first order.</p>
+      <form id="joinForm" class="mt-7 flex max-sm:flex-col gap-3 max-w-[520px]" novalidate>
+        <label for="joinEmail" class="sr-only">Email address</label>
+        <input id="joinEmail" type="email" required placeholder="your@email.com" autocomplete="email"
+          class="flex-1 max-sm:flex-none w-full min-w-0 h-14 px-6 rounded-full bg-white text-[20px] outline-none border-2 border-transparent focus:border-ink transition">
+        <button type="submit" data-magnetic class="btn-dark h-14 !px-8 shrink-0 whitespace-nowrap">Sign me up</button>
+      </form>
+      <p id="joinMsg" class="mt-3 text-[18px] min-h-[27px]" role="status"></p>
+    </div>
+    <div class="relative h-[240px] md:h-full md:min-h-[340px] max-md:-mx-4">
+      <div class="pointer-events-none absolute right-0 bottom-[-110px] md:bottom-[calc(-1*clamp(56px,7vw,110px)-150px)] w-[300px] h-[300px] md:w-[380px] md:h-[380px] rounded-full bg-white/40" aria-hidden="true"></div>
+      <img loading="lazy" decoding="async" src="assets/images/dog.svg" width="340" height="300" alt="Blue cartoon dog popping out of a hole to say hello" class="dog absolute right-[8%] bottom-[-50px] md:bottom-[calc(-1*clamp(56px,7vw,110px)-70px)] w-[280px] md:w-[380px]">
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<!-- ============ About us (about.html) ============ -->
+<section id="about" aria-labelledby="aboutTitle" class="relative bg-white pb-[clamp(56px,8vw,120px)]">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)]">
+
+    <!-- Intro -->
+    <div class="grid lg:grid-cols-[1.05fr_.95fr] gap-[clamp(28px,5vw,72px)] items-center">
+      <div class="reveal">
+        <p class="eyebrow">Our story</p>
+        <h1 id="aboutTitle" class="h-display mt-3">It started with one very picky dog</h1>
+        <p class="text-[clamp(19px,1.6vw,23px)] text-body/80 mt-5 max-w-[540px]">Feeds the Good began in a small kitchen, with a dog who refused to eat and a family who refused to give up. This is how a few home-cooked bowls turned into natural food for dogs, cats and rabbits.</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#story" class="btn-dark inline-flex">Read our story <span aria-hidden="true">↓</span></a>
+          <a href="shop.html" class="chip">Visit the shop</a>
+        </div>
+        <ul class="about-trust mt-8" aria-label="Why you can trust us">
+          <li><span class="about-trust-ic" aria-hidden="true">✓</span>Recipes reviewed by vets</li>
+          <li><span class="about-trust-ic" aria-hidden="true">✓</span>Cooked in small batches</li>
+          <li><span class="about-trust-ic" aria-hidden="true">✓</span>30-day happy-bowl promise</li>
+        </ul>
+      </div>
+      <div class="reveal about-hero" id="aboutHero" aria-hidden="true">
+        <img src="assets/images/cat.svg" alt="" class="about-hero-cat" loading="lazy">
+        <img src="assets/images/dog.svg" alt="" class="about-hero-dog" loading="lazy">
+        <span class="about-bubble">Biscuit, our first taster</span>
+        <span class="about-float about-float-1">Real food</span>
+        <span class="about-float about-float-2">No fillers</span>
+      </div>
+    </div>
+
+    <!-- Story: pinned chapters -->
+    <div id="story" class="mt-[clamp(72px,9vw,140px)] scroll-mt-24">
+      <div class="reveal text-center max-w-[720px] mx-auto">
+        <p class="eyebrow">Chapter by chapter</p>
+        <h2 class="h-display mt-3">From one bowl to thousands</h2>
+        <p class="text-[20px] text-body/75 mt-4">Keep scrolling. The story moves with you.</p>
+      </div>
+    </div>
+    <div class="st mt-[clamp(20px,3vw,40px)]" id="storyStage">
+      <div class="st-track">
+        <i class="st-snap" aria-hidden="true"></i><i class="st-snap" aria-hidden="true"></i><i class="st-snap" aria-hidden="true"></i><i class="st-snap" aria-hidden="true"></i><i class="st-snap" aria-hidden="true"></i><i class="st-snap" aria-hidden="true"></i>
+        <div class="st-sticky">
+          <div class="st-card" id="stCard">
+            <div class="st-slides">
+              <article class="st-slide is-active" data-bg="#F9DCCF"><div class="st-text"><span class="tl-year">Chapter 1</span><p class="st-yr" aria-hidden="true">2019</p><h3>The bowl nobody wanted</h3><p>Biscuit, a rescue dachshund, stopped eating his dry food. He would sniff the bowl, sigh and walk away. Our vet said the food was fine, but Biscuit clearly did not agree.</p></div><div class="st-art"><img src="assets/images/bowl.svg" alt="An untouched food bowl" loading="lazy"></div></article>
+              <article class="st-slide" data-bg="#F3E5B5"><div class="st-text"><span class="tl-year">Chapter 2</span><p class="st-yr" aria-hidden="true">2020</p><h3>Kitchen experiments</h3><p>We started cooking for him: chicken, pumpkin, carrots and rice, with nothing we could not pronounce. After 40 tries and a lot of washing up, Biscuit finally licked the bowl clean.</p></div><div class="st-art"><img src="assets/images/step2.svg" alt="A cooking pot" loading="lazy"></div></article>
+              <article class="st-slide" data-bg="#E6DFF2"><div class="st-text"><span class="tl-year">Chapter 3</span><p class="st-yr" aria-hidden="true">2021</p><h3>A vet said yes</h3><p>Home cooking is lovely, but it has to be balanced. We worked with vets and a pet nutritionist to turn our kitchen recipes into complete meals with the right protein, vitamins and minerals.</p></div><div class="st-art"><img src="assets/images/clinic.svg" alt="A friendly vet clinic" loading="lazy"></div></article>
+              <article class="st-slide" data-bg="#C9DEEA"><div class="st-text"><span class="tl-year">Chapter 4</span><p class="st-yr" aria-hidden="true">2022</p><h3>The first 100 bowls</h3><p>Friends asked for a bag, then their friends did too. We packed the first 100 orders by hand, with a thank-you note in every box. Feeds the Good was officially born.</p></div><div class="st-art"><img src="assets/images/step3.svg" alt="A delivery box with a heart" loading="lazy"></div></article>
+              <article class="st-slide" data-bg="#DCD6EE"><div class="st-text"><span class="tl-year">Chapter 5</span><p class="st-yr" aria-hidden="true">2024</p><h3>Cats and rabbits joined the family</h3><p>Customers kept asking, "What about my cat?" and "Can my rabbit have something too?" So we built new recipes for them, plus bowls, beds and toys we would use at home.</p></div><div class="st-art"><img src="assets/images/cat.svg" alt="A purple cat lying down" loading="lazy"></div></article>
+              <article class="st-slide" data-bg="#D6EADC"><div class="st-text"><span class="tl-year">Chapter 6</span><p class="st-yr" aria-hidden="true">Today</p><h3>Still tasting every batch</h3><p>We are a bigger team now, but the rule is the same: if our own pets would not eat it, we do not sell it. Biscuit is retired, and he still checks every new recipe.</p></div><div class="st-art"><img src="assets/images/bag-daily.svg" alt="A bag of Daily Bowl food" loading="lazy"></div></article>
+            </div>
+            <div class="st-foot">
+              <div class="st-dots" role="tablist" aria-label="Chapters" id="stDots"></div>
+              <div class="st-bar" aria-hidden="true"><i id="stBar"></i></div>
+              <span class="st-count" id="stCount">1 / 6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Numbers -->
+    <div class="mt-[clamp(56px,7vw,110px)] reveal rounded-[clamp(22px,2.4vw,36px)] bg-ink text-white px-[clamp(24px,4vw,56px)] py-[clamp(32px,4vw,56px)]">
+      <p class="eyebrow !text-mint text-center">Where we are today</p>
+      <dl class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center" id="aboutStats">
+        <div><dt class="sr-only">Bowls delivered</dt><dd class="stat"><b data-count="250000" data-suffix="+">0</b><span>bowls delivered</span></dd></div>
+        <div><dt class="sr-only">Happy pets</dt><dd class="stat"><b data-count="18000" data-suffix="+">0</b><span>happy pets</span></dd></div>
+        <div><dt class="sr-only">Recipes tested</dt><dd class="stat"><b data-count="120">0</b><span>recipes tested</span></dd></div>
+        <div><dt class="sr-only">Partner vets</dt><dd class="stat"><b data-count="45">0</b><span>partner vets</span></dd></div>
+      </dl>
+    </div>
+
+    <!-- Quality: checked at every step -->
+    <div class="mt-[clamp(64px,8vw,120px)]">
+      <div class="reveal max-w-[720px]">
+        <p class="eyebrow">How we make every batch</p>
+        <h2 class="h-display mt-3">Checked at every step</h2>
+        <p class="text-[20px] text-body/75 mt-4">No shortcuts. Each step gets a tick before the next one starts.</p>
+      </div>
+      <ol class="qa mt-10" id="qa">
+        <li class="qa-step"><span class="qa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><b>Sourced</b><p>Meat, fish, hay and veggies from farms and suppliers we visit ourselves.</p></li>
+        <li class="qa-step"><span class="qa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><b>Cooked</b><p>Gently cooked in small batches at low heat, so the goodness stays in.</p></li>
+        <li class="qa-step"><span class="qa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><b>Tested</b><p>Every batch is checked for quality and safety before it leaves the kitchen.</p></li>
+        <li class="qa-step"><span class="qa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><b>Tasted</b><p>Our tasters try new recipes first. If they walk away, we start again.</p></li>
+        <li class="qa-step"><span class="qa-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><b>Packed</b><p>Sealed in recyclable, pre-portioned packs and sent to you fresh.</p></li>
+      </ol>
+    </div>
+
+    <!-- Values -->
+    <div class="mt-[clamp(64px,8vw,120px)]">
+      <div class="reveal max-w-[720px]">
+        <p class="eyebrow">What we believe</p>
+        <h2 class="h-display mt-3">Four promises we keep</h2>
+        <p class="text-[20px] text-body/75 mt-4">Tap a card to see how we keep each promise.</p>
+      </div>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4" id="values">
+        <button type="button" class="value reveal" style="--bg:#F9DCCF" aria-expanded="false"><span class="value-n">01</span><b>Real food only</b><span class="value-short">Ingredients you can see and say.</span><span class="value-more">Every recipe starts with real meat, fish or hay, plus whole veggies. No fillers, no artificial colours and no mystery meal.</span><span class="value-plus" aria-hidden="true">+</span></button>
+        <button type="button" class="value reveal" style="--bg:#C9DEEA" aria-expanded="false"><span class="value-n">02</span><b>Honest labels</b><span class="value-short">What is on the bag is in the bag.</span><span class="value-more">We list every ingredient with its share, plus clear feeding guides. If a recipe changes, we tell you first.</span><span class="value-plus" aria-hidden="true">+</span></button>
+        <button type="button" class="value reveal" style="--bg:#D6EADC" aria-expanded="false"><span class="value-n">03</span><b>Kind to the planet</b><span class="value-short">Less plastic, smarter packs.</span><span class="value-more">Recyclable pre-portioned packs inside a plastic-free box, and local suppliers wherever we can.</span><span class="value-plus" aria-hidden="true">+</span></button>
+        <button type="button" class="value reveal" style="--bg:#DCD6EE" aria-expanded="false"><span class="value-n">04</span><b>Every pet matters</b><span class="value-short">Big dogs, shy cats, tiny rabbits.</span><span class="value-more">We test each recipe with real pets of every size and age, and with vets who check that every meal is complete.</span><span class="value-plus" aria-hidden="true">+</span></button>
+      </div>
+    </div>
+
+    <!-- Meet the tasters -->
+    <div class="mt-[clamp(64px,8vw,120px)]">
+      <div class="reveal text-center max-w-[720px] mx-auto">
+        <p class="eyebrow">Meet the tasters</p>
+        <h2 class="h-display mt-3">Our toughest critics</h2>
+      </div>
+      <div class="mt-6 flex justify-center">
+        <div class="seg-tabs" role="tablist" aria-label="Tasters" id="tasterTabs">
+          <button type="button" role="tab" data-taster="biscuit" aria-selected="true">Biscuit</button>
+          <button type="button" role="tab" data-taster="mochi" aria-selected="false">Mochi</button>
+          <button type="button" role="tab" data-taster="clover" aria-selected="false">Clover</button>
+        </div>
+      </div>
+      <div class="taster mt-6 reveal" id="taster" role="tabpanel" aria-live="polite">
+        <div class="taster-art" id="tasterArt"><img id="tasterImg" src="assets/images/dog.svg" alt="Biscuit the dachshund"></div>
+        <div class="taster-body">
+          <p class="text-muted text-[16px] uppercase tracking-[0.08em]" id="tasterRole">Chief taster · Dog</p>
+          <h3 class="text-[clamp(34px,3.4vw,48px)] leading-none mt-2" id="tasterName">Biscuit</h3>
+          <p class="text-[clamp(19px,1.5vw,22px)] text-body/80 mt-4" id="tasterQuote">“I used to walk away from my bowl. Now I wait by it ten minutes early.”</p>
+          <ul class="taster-facts mt-5" id="tasterFacts"></ul>
+          <a href="product.html?p=daily" class="btn-dark mt-6 inline-flex" id="tasterFav">Favourite: Daily Bowl <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Promise -->
+    <div class="mt-[clamp(64px,8vw,120px)] promise reveal">
+      <span class="promise-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+      <div>
+        <p class="eyebrow !text-mint">Our promise to you</p>
+        <h2 class="text-[clamp(32px,3.4vw,50px)] leading-[1.05] mt-2">The happy-bowl promise</h2>
+        <p class="text-[clamp(18px,1.4vw,21px)] text-white/75 mt-3 max-w-[620px]">If your pet does not love their first bag, tell us within 30 days and we will refund you in full. No forms and no fuss.</p>
+      </div>
+      <a href="index.html#faq" class="btn-orange promise-btn">Read the FAQ <span aria-hidden="true">→</span></a>
+    </div>
+
+    <!-- Closing -->
+    <div class="mt-[clamp(40px,5vw,72px)] reveal rounded-[clamp(22px,2.4vw,36px)] bg-[#F3E5B5] px-[clamp(24px,4.4vw,64px)] py-[clamp(36px,5vw,72px)] text-center">
+      <p class="eyebrow">The next chapter</p>
+      <h2 class="h-display mt-3">Come for the food,<br class="hidden sm:block"> stay for the happy bowls</h2>
+      <p class="text-[clamp(19px,1.5vw,22px)] text-body/80 mt-4 max-w-[560px] mx-auto">Every order helps us cook for more pets. Thank you for being part of the story.</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-3">
+        <a href="shop.html" class="btn-dark inline-flex">Shop food &amp; accessories <span aria-hidden="true">→</span></a>
+        <a href="index.html#join" class="chip chip-light">Join the newsletter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot relative bg-ink text-white rounded-t-[clamp(28px,4vw,56px)] -mt-[clamp(28px,4vw,56px)] z-10 overflow-hidden">
+  <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] pt-[clamp(40px,5vw,72px)] pb-6">
+    <ul class="grid grid-cols-2 lg:grid-cols-4 gap-3" aria-label="Why pet parents choose us">
+      <li class="foot-perk"><span class="foot-perk-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><span><b>Free delivery</b><small>On orders over ₹999</small></span></li>
+      <li class="foot-perk"><span class="foot-perk-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19 13 11"/></svg></span><span><b>Real ingredients</b><small>No fillers or colours</small></span></li>
+      <li class="foot-perk"><span class="foot-perk-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg></span><span><b>Pause any time</b><small>Skip or move a delivery</small></span></li>
+      <li class="foot-perk"><span class="foot-perk-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-9-8.6C1.6 8.3 3.6 5 7 5c2 0 3.3 1.1 5 3 1.7-1.9 3-3 5-3 3.4 0 5.4 3.3 4 6.4C19 15.6 12 20 12 20Z"/></svg></span><span><b>Vet approved</b><small>Made for every pet</small></span></li>
+    </ul>
+
+    <div class="mt-[clamp(40px,5vw,64px)] grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:gap-10">
+      <div class="col-span-2 md:col-span-1">
+        <a href="index.html" class="inline-flex items-center gap-3" aria-label="Feeds the Good home">
+          <span class="grid place-items-center w-12 h-12 rounded-full bg-white"><img loading="lazy" decoding="async" src="assets/images/pawink.svg" width="40" height="40" alt="" class="w-6 h-6"></span>
+          <span class="text-[30px]">Feeds the Good</span>
+        </a>
+        <p class="mt-4 text-white/65 text-[19px] max-w-[320px]">Natural food and little extras for dogs, cats and rabbits. Questions? We reply within one day.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" class="social"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" class="social"><svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3Z"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" class="social"><svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Shop"><p class="foot-h">Shop</p><ul class="foot-list"><li><a href="shop.html?f=dog">Dog food</a></li><li><a href="shop.html?f=cat">Cat food</a></li><li><a href="shop.html?f=rabbit">Rabbit food</a></li><li><a href="shop.html?f=acc">Accessories</a></li></ul></nav>
+      <nav aria-label="Company"><p class="foot-h">Company</p><ul class="foot-list"><li><a href="#about">About us</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#bowl">Ingredients</a></li><li><a href="index.html#pets">Clinics</a></li><li><a href="index.html#join">Newsletter</a></li></ul></nav>
+      <nav aria-label="Help"><p class="foot-h">Help</p><ul class="foot-list"><li><a href="index.html#faq">FAQ</a></li><li><a href="index.html#calculator">Portion guide</a></li><li><a href="index.html#faq">Delivery questions</a></li><li><a href="cart.html">Your bowl</a></li></ul></nav>
+    </div>
+
+    <div class="mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row gap-4 items-center justify-between text-white/55 text-[17px]">
+      <p class="text-center md:text-left">© 2026 Feeds the Good. Made with love for pets everywhere.</p>
+      <ul class="flex flex-wrap justify-center gap-2" aria-label="Ways to pay"><li class="foot-pay">UPI</li><li class="foot-pay">Cards</li><li class="foot-pay">Cash on delivery</li></ul>
+      <button id="toTop" type="button" class="inline-flex items-center gap-2 text-white/80 hover:text-white transition">Back to top <span class="grid place-items-center w-9 h-9 rounded-full bg-white/10 hover:bg-brand transition">↑</span></button>
+    </div>
+  </div>
+  <p class="foot-mark" aria-hidden="true">Feeds the Good</p>
+</footer>
+
+<!-- Floating cart button -->
+<button id="cartFab" type="button" aria-label="Open cart" class="md:hidden fixed right-5 bottom-5 z-40 w-16 h-16 rounded-full bg-brand text-white grid place-items-center shadow-[0_14px_30px_-10px_rgba(42,140,95,.8)] transition duration-300 scale-0 hover:scale-105">
+  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+  <span id="cartCount" class="absolute -top-1 -right-1 min-w-[26px] h-[26px] px-1.5 rounded-full bg-ink text-white text-[16px] grid place-items-center">0</span>
+</button>
+
+<!-- Cart drawer -->
+<div id="cart" class="layer fixed inset-0 z-[55]" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div data-cart-close class="layer-bg absolute inset-0 bg-ink/40 backdrop-blur-[2px]"></div>
+  <div class="cart-panel absolute right-0 top-0 h-full h-[100dvh] w-full max-w-[440px] bg-white flex flex-col sm:rounded-l-[28px] overflow-hidden">
+    <div class="shrink-0 px-6 pt-5 pb-4 max-sm:px-5 max-sm:pt-4 max-sm:pb-3">
+      <a href="shop.html" data-cart-close class="cart-back"><span aria-hidden="true">←</span> Continue shopping</a>
+      <div class="flex items-end justify-between gap-4 mt-3">
+        <div>
+          <h2 id="cartTitle" class="cart-title text-[36px] leading-none">Your bowl</h2>
+          <p id="cartSub" class="cart-sub"></p>
+        </div>
+        <button data-cart-close type="button" aria-label="Close cart" class="icon-btn cart-x">
+          <svg class="w-4 h-4" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>
+        </button>
+      </div>
+      <div class="seg-tabs mt-4" role="tablist" aria-label="Cart views">
+        <button type="button" role="tab" data-cview="bowl" aria-selected="true">Bowl <span id="tabCount" class="tab-badge">0</span></button>
+        <button type="button" role="tab" data-cview="orders" aria-selected="false">Orders <span id="tabOrders" class="tab-badge">0</span></button>
+      </div>
+    </div>
+
+    <!-- Bowl view -->
+    <div id="cviewBowl" class="flex-1 flex flex-col min-h-0">
+     <div id="cartScroll" class="flex-1 min-h-0 overflow-y-auto overscroll-contain px-6 max-sm:px-5 pb-4">
+      <div id="freeShip" class="rounded-2xl bg-[#F3F4F7] px-4 py-3">
+        <p id="freeShipTxt" class="text-[17px] text-ink/80">Add ₹999 more for free delivery</p>
+        <div class="relative mt-2 h-2 rounded-full bg-white">
+          <div id="freeShipBar" class="h-full rounded-full bg-mint transition-[width] duration-500" style="width:0%"></div>
+          <span id="freeShipIcon" class="ship-ic" style="left:0%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8" fill="#fff"/><circle cx="17" cy="17.5" r="1.8" fill="#fff"/></svg></span>
+        </div>
+      </div>
+      <ul id="cartItems" class="pt-4 space-y-3"></ul>
+      <div id="upsell" class="pt-3"></div>
+     </div>
+      <div id="cartFoot" class="shrink-0 px-6 max-sm:px-5 pt-3 pb-[max(20px,env(safe-area-inset-bottom))] border-t border-line bg-white shadow-[0_-12px_24px_-18px_rgba(27,34,48,.25)]">
+        <button type="button" id="promoToggle" class="text-[18px] text-ink/70 hover:text-brand inline-flex items-center gap-1.5" aria-expanded="false" aria-controls="promoBox"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span id="promoToggleTxt">Have a promo code?</span></button>
+        <div id="promoBox" hidden class="mt-2">
+        <form id="promoForm" class="flex gap-2" novalidate>
+          <label for="promoInput" class="sr-only">Promo code</label>
+          <input id="promoInput" type="text" placeholder="Promo code" autocomplete="off" class="field flex-1 !h-11 uppercase placeholder:normal-case">
+          <button type="submit" class="h-11 px-5 rounded-full border-2 border-ink text-[18px] hover:bg-ink hover:text-white transition">Apply</button>
+        </form>
+        <p id="promoMsg" class="text-[16px] mt-1.5 min-h-[22px] text-muted">Try <button type="button" class="underline decoration-dotted hover:text-brand" data-code="WOOF15">WOOF15</button> for 15% off</p>
+        </div>
+        <dl class="mt-2 space-y-0.5 text-[19px] max-sm:text-[18px]">
+          <div class="flex justify-between text-ink/70"><dt>Subtotal</dt><dd id="sumSub">₹0</dd></div>
+          <div class="flex justify-between text-[#3E8E63]" id="sumDiscRow" hidden><dt>Discount <span id="sumCode"></span></dt><dd id="sumDisc">−₹0</dd></div>
+          <div class="flex justify-between text-ink/70"><dt>Delivery</dt><dd id="sumShip">₹0</dd></div>
+          <div class="flex justify-between text-[26px] max-sm:text-[24px] pt-1"><dt>Total</dt><dd id="sumTotal">₹0</dd></div>
+        </dl>
+        <button id="checkout" type="button" class="mt-3 w-full h-14 max-sm:h-[52px] rounded-full bg-ink hover:bg-brand text-white text-[22px] transition disabled:opacity-40 disabled:hover:bg-ink flex items-center justify-center gap-2" disabled>Checkout <span aria-hidden="true">→</span></button>
+        <ul class="cart-trust" aria-label="Good to know">
+          <li>Secure checkout</li><li>Pause or skip any time</li><li>Fresh in 2–3 days</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Orders view -->
+    <div id="cviewOrders" class="flex-1 overflow-y-auto px-6 py-2" hidden>
+      <ul id="ordersList" class="space-y-3"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- Product view -->
+<div id="pview" class="layer fixed inset-0 z-[52] bg-white overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="pvName">
+  <div class="pv-inner min-h-full">
+    <div class="sticky top-0 z-10 bg-white/85 backdrop-blur-md">
+      <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] h-[76px] flex items-center justify-between">
+        <button type="button" id="pvBack" class="inline-flex items-center gap-2 text-[20px] hover:text-brand transition"><span class="icon-btn !w-10 !h-10">←</span>Back to shop</button>
+        <span class="hidden sm:inline-flex items-center gap-2 text-[22px]"><span class="grid place-items-center w-9 h-9 rounded-full bg-ink"><img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" class="w-4 h-4"></span>Feeds the Good</span>
+        <button type="button" data-open-cart class="relative icon-btn !w-11 !h-11 !bg-brand text-white" aria-label="Open cart">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-badge absolute -top-1.5 -right-1.5 min-w-[22px] h-[22px] px-1 rounded-full bg-ink text-white text-[14px] grid place-items-center">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] pb-12 pt-2 grid lg:grid-cols-2 gap-[clamp(24px,4vw,64px)]">
+      <div class="lg:sticky lg:top-[92px] self-start">
+        <div id="pvArt" class="pv-art relative aspect-square rounded-[32px] grid place-items-center overflow-hidden">
+          <span id="pvBadge" class="badge !text-[18px]"></span>
+          <img loading="lazy" decoding="async" id="pvImg" alt="" class="pv-img relative w-[56%]">
+        </div>
+        <div class="mt-4 flex gap-3" role="tablist" aria-label="Product images" id="pvThumbs"></div>
+      </div>
+
+      <div class="pt-2">
+        <p id="pvTags" class="eyebrow"></p>
+        <h1 id="pvName" class="h-display mt-2 !text-[clamp(48px,6vw,84px)]"></h1>
+        <p id="pvDesc" class="text-[22px] leading-snug text-body/80 mt-3 max-w-[520px]"></p>
+
+        <div class="mt-6 flex items-end gap-3"><p id="pvPrice" class="text-[48px] leading-none"></p><p id="pvPerKg" class="text-[19px] text-muted pb-1"></p></div>
+
+        <fieldset class="mt-6">
+          <legend class="text-[20px]">Pack size</legend>
+          <div class="mt-2 grid grid-cols-2 gap-3" id="pvSizes"></div>
+        </fieldset>
+
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <div class="stepper" aria-label="Quantity">
+            <button type="button" id="pvMinus" aria-label="Decrease quantity">−</button>
+            <output id="pvQty" aria-live="polite">1</output>
+            <button type="button" id="pvPlus" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" id="pvAdd" class="add-btn !w-auto flex-1 min-w-[180px] !h-14 !bg-ink !text-white hover:!bg-ink/90">Add to bowl</button>
+          <button type="button" id="pvBuy" class="btn-orange !h-14 !px-7 flex-1 min-w-[150px]">Buy now</button>
+        </div>
+
+        <ul class="mt-6 grid sm:grid-cols-3 gap-3 text-[17px]">
+          <li class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Free delivery over ₹999</li>
+          <li class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Fresh at your door in 2–3 days</li>
+          <li class="perk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6v12M15 6v12"/></svg>Pause or skip any time</li>
+        </ul>
+
+        <div class="mt-8">
+          <div class="seg-tabs" role="tablist" aria-label="Product details" id="pvTabs">
+            <button type="button" role="tab" data-ptab="ing" aria-selected="true">Ingredients</button>
+            <button type="button" role="tab" data-ptab="feed" aria-selected="false">Feeding guide</button>
+            <button type="button" role="tab" data-ptab="nut" aria-selected="false">Nutrition</button>
+          </div>
+          <div id="pvTabBody" class="mt-4 min-h-[150px]" role="tabpanel"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-[1288px] px-[clamp(16px,3.6vw,46px)] pb-24 max-lg:pb-32">
+      <div class="border-t border-line pt-10"></div>
+      <h2 class="text-[clamp(34px,3.6vw,52px)] leading-none">You might also like</h2>
+      <div id="pvMore" class="mt-5 grid sm:grid-cols-3 gap-4"></div>
+    </div>
+  </div>
+  <div id="pvBar" class="pv-bar lg:hidden" aria-hidden="true">
+    <div class="min-w-0 flex-1"><p id="pvBarName" class="text-[18px] text-muted leading-none truncate"></p><p id="pvBarPrice" class="text-[26px] leading-tight"></p></div>
+    <button type="button" id="pvBarAdd" class="btn-orange !h-12 !px-6 shrink-0" tabindex="-1">Add to bowl</button>
+  </div>
+</div>
+
+<!-- Checkout -->
+<div id="checkoutView" class="layer fixed inset-0 z-[58] bg-[#F6F8FA] overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="co-inner min-h-full">
+    <div class="sticky top-0 z-10 bg-[#F6F8FA]/90 backdrop-blur-md border-b border-[#E6EBF0]">
+      <div class="mx-auto max-w-[1180px] px-[clamp(16px,3vw,40px)] h-[76px] grid grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_1fr] items-center gap-4">
+        <button type="button" id="coBack" class="inline-flex items-center gap-2 whitespace-nowrap text-[20px] hover:text-brand transition"><span class="icon-btn !w-10 !h-10 !bg-white">←</span><span id="coBackTxt">Back to bowl</span></button>
+        <ol class="co-steps justify-self-end md:justify-self-center" aria-label="Checkout steps">
+          <li data-step="1" class="is-on"><span>1</span><em>Details</em></li>
+          <li data-step="2"><span>2</span><em>Payment</em></li>
+          <li data-step="3"><span>3</span><em>Review</em></li>
+        </ol>
+        <span class="w-[120px] hidden md:block"></span>
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-[1180px] px-[clamp(16px,3vw,40px)] pb-20">
+      <div class="pt-[clamp(20px,3vw,36px)] pb-[clamp(18px,2.4vw,30px)]">
+        <h1 id="coTitle" class="text-[clamp(40px,4.4vw,64px)] leading-none">Checkout</h1>
+        <p class="text-muted text-[clamp(18px,1.4vw,21px)] mt-2">Almost there. It only takes a minute.</p>
+      </div>
+      <div class="grid lg:grid-cols-[1fr_380px] gap-[clamp(20px,3vw,40px)] items-start">
+      <div class="space-y-6">
+        <div class="lg:hidden mt-4 card-w !p-0 overflow-hidden">
+          <button type="button" id="coSumToggle" class="w-full flex items-center justify-between gap-3 px-5 py-4 text-left" aria-expanded="false" aria-controls="coSumPanel">
+            <span class="inline-flex items-center gap-2 text-[19px]"><svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.4 10.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="coSumLbl">Show order summary</span><svg class="co-chev w-4 h-4 transition-transform" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4.5 6 7.5 9 4.5"/></svg></span>
+            <span id="coSumTotal" class="text-[24px]"></span>
+          </button>
+          <div id="coSumPanel" class="px-5 pb-5 border-t border-dashed border-line" hidden></div>
+        </div>
+
+        <!-- Step 1 -->
+        <form id="coStep1" class="co-step card-w" novalidate>
+          <p class="co-eyebrow">Step 1 of 3</p>
+          <h2 class="co-h">Where should we deliver?</h2>
+          <div class="grid sm:grid-cols-2 gap-x-4 gap-y-5 mt-5">
+            <label class="fl"><span>Full name</span><input name="name" class="field" required autocomplete="name" placeholder="Priya Sharma"></label>
+            <label class="fl"><span>Phone</span><div class="relative"><span class="absolute left-4 top-1/2 -translate-y-1/2 text-muted text-[19px]">+91</span><input name="phone" class="field !pl-14" required inputmode="numeric" maxlength="11" autocomplete="tel-national" placeholder="98765 43210"></div></label>
+            <label class="fl sm:col-span-2"><span>Email <i class="text-muted not-italic">(for your receipt)</i></span><input name="email" type="email" class="field" required autocomplete="email" placeholder="you@email.com"></label>
+            <label class="fl sm:col-span-2"><span>Address</span><input name="address" class="field" required autocomplete="street-address" placeholder="Flat, building, street"></label>
+            <label class="fl"><span>City</span><input name="city" class="field" required autocomplete="address-level2" placeholder="Bengaluru"></label>
+            <label class="fl"><span>Pincode</span><input name="pin" class="field" required inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="560001"></label>
+          </div>
+          <div class="mt-8 pt-7 border-t border-line"></div>
+          <h2 class="co-h">When works for you?</h2>
+          <p class="co-lbl">Day</p>
+          <div class="chip-row" id="coDates" role="radiogroup" aria-label="Delivery day"></div>
+          <p class="co-lbl">Time</p>
+          <div class="chip-row" id="coSlots" role="radiogroup" aria-label="Delivery time">
+            <button type="button" role="radio" data-slot="Morning · 8–12" aria-checked="true" class="pick is-on"><b>Morning</b><small>8 am – 12 pm</small></button>
+            <button type="button" role="radio" data-slot="Afternoon · 12–4" aria-checked="false" class="pick"><b>Afternoon</b><small>12 – 4 pm</small></button>
+            <button type="button" role="radio" data-slot="Evening · 4–8" aria-checked="false" class="pick"><b>Evening</b><small>4 – 8 pm</small></button>
+          </div>
+          <label class="mt-7 inline-flex items-center gap-3 text-[19px] cursor-pointer select-none"><input type="checkbox" name="save" class="cbox" checked>Remember my details on this device</label>
+          <button type="submit" class="co-next">Continue to payment <span aria-hidden="true">→</span></button>
+          <p class="co-note">You’ll review everything before paying. No charge yet.</p>
+        </form>
+
+        <!-- Step 2 -->
+        <form id="coStep2" class="co-step card-w" novalidate hidden>
+          <p class="co-eyebrow">Step 2 of 3</p>
+          <h2 class="co-h">How would you like to pay?</h2>
+          <div class="demo-note mt-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>Demo checkout: no real payment is taken, and card details never leave this page.</div>
+          <div class="grid grid-cols-3 gap-3 max-sm:gap-2 mt-4" role="radiogroup" aria-label="Payment method" id="payMethods">
+            <button type="button" role="radio" data-pay="upi" aria-checked="true" class="pay is-on">
+              <span class="pay-ic bg-[#D6EADC] text-[#3E8E63]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></svg></span><b>UPI</b><small>Any UPI app</small>
+            </button>
+            <button type="button" role="radio" data-pay="card" aria-checked="false" class="pay">
+              <span class="pay-ic bg-[#C9DEEA] text-[#1268E3]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6 15h4"/></svg></span><b>Card</b><small>Debit or credit</small>
+            </button>
+            <button type="button" role="radio" data-pay="cod" aria-checked="false" class="pay">
+              <span class="pay-ic bg-[#F3E5B5] text-[#B8860B]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg></span><b>Cash</b><small>Pay on delivery</small>
+            </button>
+          </div>
+
+          <div data-paypanel="upi" class="mt-6">
+            <label class="fl max-w-[420px]"><span>UPI ID</span><input name="upi" class="field" placeholder="yourname@bank" autocomplete="off"></label>
+            <div class="flex flex-wrap items-center gap-2 mt-3" id="upiChips"><span class="text-muted text-[16px] mr-1">Quick pick</span><button type="button" class="upi-chip" data-sfx="@okicici">@okicici</button><button type="button" class="upi-chip" data-sfx="@oksbi">@oksbi</button><button type="button" class="upi-chip" data-sfx="@ybl">@ybl</button><button type="button" class="upi-chip" data-sfx="@paytm">@paytm</button></div>
+            <p class="text-muted text-[17px] mt-3">In a real order, you would approve the payment in your UPI app.</p>
+          </div>
+
+          <div data-paypanel="card" class="mt-6 grid md:grid-cols-[1fr_300px] gap-6 items-start" hidden>
+            <div class="grid grid-cols-2 gap-4">
+              <label class="fl col-span-2"><span>Card number</span><input name="cnum" class="field tracking-wider" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242" autocomplete="off"></label>
+              <label class="fl col-span-2"><span>Name on card</span><input name="cname" class="field" placeholder="PRIYA SHARMA" autocomplete="off"></label>
+              <label class="fl"><span>Expiry</span><input name="cexp" class="field" inputmode="numeric" maxlength="5" placeholder="MM/YY" autocomplete="off"></label>
+              <label class="fl"><span>CVV</span><input name="ccvv" class="field" inputmode="numeric" maxlength="4" placeholder="•••" type="password" autocomplete="off"></label>
+            </div>
+            <div class="ccard" id="ccard" aria-hidden="true">
+              <div class="flex justify-between items-start"><span class="grid place-items-center w-10 h-10 rounded-full bg-white/90"><img loading="lazy" decoding="async" src="assets/images/pawink.svg" width="40" height="40" alt="" class="w-5 h-5"></span><span class="text-[16px] opacity-80">DEMO</span></div>
+              <p id="ccNum" class="relative z-10 text-[24px] tracking-[0.12em] mt-5">•••• •••• •••• ••••</p>
+              <div class="relative z-10 flex justify-between items-end gap-3 mt-5 text-[17px]"><span class="min-w-0"><small class="block text-[12px] tracking-[0.1em] opacity-70">CARD HOLDER</small><span id="ccName" class="block uppercase truncate max-w-[170px]">Your name</span></span><span class="text-right shrink-0"><small class="block text-[12px] tracking-[0.1em] opacity-70">EXPIRES</small><span id="ccExp" class="block">MM/YY</span></span></div>
+              <img loading="lazy" decoding="async" src="assets/images/dog.svg" width="340" height="300" alt="" class="pointer-events-none absolute -right-10 -bottom-12 w-[120px] opacity-25">
+            </div>
+          </div>
+
+          <div data-paypanel="cod" class="mt-6" hidden>
+            <div class="cod-card"><span class="rb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.5"/></svg></span><div><p class="text-[22px] leading-tight">Pay when your bowl arrives</p><p class="text-muted text-[18px] mt-1">You can pay with cash or any UPI app. Please keep exact change if you can.</p></div></div>
+          </div>
+          <button type="submit" class="co-next">Review order <span aria-hidden="true">→</span></button>
+        </form>
+
+        <!-- Step 3 -->
+        <div id="coStep3" class="co-step card-w" hidden>
+          <p class="co-eyebrow">Step 3 of 3</p>
+          <h2 class="co-h">Review your order</h2>
+          <div class="grid sm:grid-cols-2 gap-3 mt-5" id="coReview"></div>
+          <div class="lg:hidden mt-6"><p class="co-lbl !mt-0">Your bowl</p><ul id="coReviewItems" class="space-y-3 mt-3"></ul></div>
+          <div class="co-paybar mt-7"><div><p class="text-muted text-[16px]">Total to pay</p><p class="text-[36px] leading-none mt-1" id="coPayTotal"></p></div><p class="text-right text-[17px] text-[#2E7050]" id="coPayNote"></p></div>
+          <button type="button" id="payBtn" class="co-next !bg-brand hover:!bg-[#1F7449]">Pay ₹0</button>
+          <p class="co-note">This is a demo shop, so no real payment is taken.</p>
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <aside id="coAside" class="card-w max-lg:hidden lg:sticky lg:top-[100px]" aria-label="Order summary">
+        <div class="flex items-baseline justify-between gap-3"><h2 class="co-h">Order summary</h2><a href="cart.html" class="text-[18px] text-muted underline decoration-dotted hover:text-brand">Edit bowl</a></div>
+        <ul id="coItems" class="mt-4 -mx-2 px-2 pt-2 space-y-3 max-h-[300px] overflow-y-auto"></ul>
+        <dl class="mt-4 pt-4 border-t border-dashed border-line space-y-1 text-[19px]">
+          <div class="flex justify-between text-ink/70"><dt>Subtotal</dt><dd id="coSub"></dd></div>
+          <div class="flex justify-between text-[#3E8E63]" id="coDiscRow" hidden><dt>Discount</dt><dd id="coDisc"></dd></div>
+          <div class="flex justify-between text-ink/70"><dt>Delivery</dt><dd id="coShip"></dd></div>
+          <div class="flex justify-between text-[28px] pt-1"><dt>Total</dt><dd id="coTotal"></dd></div>
+        </dl>
+      </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Processing overlay -->
+  <div id="processing" class="absolute inset-0 z-20 bg-white/90 backdrop-blur-sm hidden place-items-center">
+    <div class="text-center">
+      <div class="proc-ring mx-auto"><img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" class="w-10 h-10"></div>
+      <p id="procTxt" class="text-[30px] mt-6">Fetching your payment…</p>
+      <p class="text-muted text-[18px]">This only takes a moment</p>
+    </div>
+  </div>
+</div>
+
+<!-- Receipt -->
+<div id="receiptView" class="layer fixed inset-0 z-[60] overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="rcTitle">
+  <div class="layer-bg fixed inset-0 bg-[#C9DEEA]"></div>
+  <div class="relative min-h-full flex flex-col items-center px-4 pt-10 pb-16">
+    <span class="rc-check" aria-hidden="true"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span>
+    <p class="rc-hello text-[clamp(36px,4vw,56px)] leading-none text-center" id="rcTitle">Order placed!</p>
+    <p class="rc-hello2 text-[20px] text-ink/70 mt-2 text-center">Thank you! Here is your receipt. You can print it or copy the order number.</p>
+    <div class="rc-layout mt-8">
+    <div class="flex flex-col items-center">
+    <div class="printer" aria-hidden="true"><span></span></div>
+    <div class="slip-clip">
+      <article id="slip" class="slip">
+        <div class="text-center">
+          <span class="inline-grid place-items-center w-14 h-14 rounded-full bg-ink"><img loading="lazy" decoding="async" src="assets/images/paw.svg" width="40" height="40" alt="" class="w-7 h-7"></span>
+          <p class="text-[30px] leading-none mt-2">Feeds the Good</p>
+          <p class="text-[16px] text-muted">natural food for every pet</p>
+        </div>
+        <div class="slip-dash"></div>
+        <dl class="slip-meta" id="rcMeta"></dl>
+        <div class="slip-dash"></div>
+        <ul id="rcItems" class="space-y-2"></ul>
+        <div class="slip-dash"></div>
+        <dl id="rcTotals" class="space-y-1 text-[18px]"></dl>
+        <div class="stamp" id="rcStamp"><span>PAID</span></div>
+        <div class="slip-dash"></div>
+        <p class="text-center text-[18px]" id="rcArrive"></p>
+        <div class="barcode" id="rcBarcode" aria-hidden="true"></div>
+        <p class="text-center text-[15px] text-muted tracking-[0.2em] mt-1" id="rcNo2"></p>
+        <p class="text-center text-[20px] mt-3">Thanks for feeding the good!</p>
+        <img loading="lazy" decoding="async" src="assets/images/pawgray.svg" width="40" height="40" alt="" class="absolute right-6 bottom-6 w-6 opacity-70 -rotate-12">
+      </article>
+    </div>
+    </div>
+    <div class="rc-actions rc-card w-full max-w-[420px]">
+      <p class="rc-eyebrow">Estimated arrival</p>
+      <p class="rc-big" id="rcArriveBig"></p>
+      <p class="text-[20px] text-muted" id="rcSlotBig"></p>
+      <p class="rc-addr" id="rcAddr"></p>
+      <div class="slip-dash"></div>
+      <p class="rc-eyebrow">Order status</p>
+      <ol class="tracker mt-5" id="rcTrack" aria-label="Order status">
+        <li class="is-done"><span></span><em>Confirmed</em></li>
+        <li><span></span><em>Packed</em></li>
+        <li><span></span><em>On the way</em></li>
+        <li><span></span><em>Delivered</em></li>
+      </ol>
+      <button type="button" id="rcDone" class="btn-dark !h-14 w-full mt-7">Continue shopping</button>
+      <div class="grid grid-cols-2 gap-3 mt-3">
+        <button type="button" id="rcPrint" class="rc-sec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg>Print / PDF</button>
+        <button type="button" id="rcCopy" class="rc-sec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>Copy order no.</button>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<!-- Get Started dialog -->
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div data-close class="absolute inset-0 bg-ink/40 backdrop-blur-[2px] opacity-0 transition-opacity duration-300" id="modalBg"></div>
+  <div id="modalPanel" class="relative w-full max-w-[480px] bg-white rounded-[28px] p-7 max-sm:p-5 shadow-card scale-95 opacity-0 transition duration-300">
+    <button data-close type="button" aria-label="Close" class="absolute right-5 top-5 w-9 h-9 grid place-items-center rounded-full hover:bg-page text-muted hover:text-ink">
+      <svg class="w-4 h-4" viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>
+    </button>
+    <p class="text-[16px] tracking-[0.08em] uppercase text-brand">Get started</p>
+    <h2 id="modalTitle" class="font-hand text-[40px] max-sm:text-[34px] leading-[1] mt-2">Pick your dog’s plan</h2>
+    <p class="text-[18px] text-body/70 mt-2">Not sure? <a href="index.html#calculator" id="modalCalc" class="underline decoration-dotted hover:text-brand">Let the portion calculator suggest one</a>.</p>
+    <div class="grid grid-cols-2 gap-3 mt-5" id="plans">
+      <button type="button" data-plan="Mini" class="plan" aria-pressed="false"><span class="plan-art" style="background:#F9DCCF"><img loading="lazy" decoding="async" src="assets/images/bag-mini.svg" width="240" height="280" alt=""></span><span class="block text-[24px] leading-none mt-3">Mini</span><span class="block text-[15px] text-muted mt-1">Small breeds</span><span class="plan-price">from ₹449</span></button>
+      <button type="button" data-plan="Daily" class="plan" aria-pressed="false"><span class="plan-art" style="background:#C9DEEA"><img loading="lazy" decoding="async" src="assets/images/bag-daily.svg" width="240" height="280" alt=""></span><span class="block text-[24px] leading-none mt-3">Daily</span><span class="block text-[15px] text-muted mt-1">Every meal</span><span class="plan-price">from ₹399</span></button>
+      <button type="button" data-plan="Special" class="plan" aria-pressed="false"><span class="plan-art" style="background:#DCD6EE"><img loading="lazy" decoding="async" src="assets/images/bag-special.svg" width="240" height="280" alt=""></span><span class="block text-[24px] leading-none mt-3">Special</span><span class="block text-[15px] text-muted mt-1">Diet care</span><span class="plan-price">from ₹549</span></button>
+      <button type="button" data-plan="Nature" class="plan" aria-pressed="false"><span class="plan-art" style="background:#D6EADC"><img loading="lazy" decoding="async" src="assets/images/bag-nature.svg" width="240" height="280" alt=""></span><span class="block text-[24px] leading-none mt-3">Nature</span><span class="block text-[15px] text-muted mt-1">Raw &amp; organic</span><span class="plan-price">from ₹599</span></button>
+    </div>
+    <button id="continueBtn" type="button" disabled class="mt-5 w-full h-14 rounded-full bg-ink text-white text-[21px] transition hover:bg-brand disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-ink">Continue</button>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite" class="fixed left-1/2 bottom-6 z-[70] w-max max-w-[calc(100vw-24px)] -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none bg-ink text-white text-[18px] px-5 py-3 rounded-full shadow-menu transition duration-300"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
