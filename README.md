@@ -1,124 +1,88 @@
-# Feeds the Good 🐾
+<div align="center">
 
-A playful, fully interactive dog-food website and shop. It's built with plain **HTML**, **Tailwind CSS** and **vanilla JavaScript**: no frameworks, no backend and no internet connection needed.
+# 🐾 Feeds the Good
 
----
+**Natural food and little extras for dogs, cats and rabbits.**<br>
+A playful pet-food shop built with plain HTML, Tailwind CSS and vanilla JavaScript.
 
-## Quick start
+![HTML](https://img.shields.io/badge/HTML-1B2230?style=flat-square&logo=html5&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2A8C5F?style=flat-square&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Vanilla_JS-ABDDF6?style=flat-square&logo=javascript&logoColor=1B2230)
+![No backend](https://img.shields.io/badge/no_backend-A6E39A?style=flat-square&logoColor=1B2230)
 
-| What you want | What to do |
-|---|---|
-| **Just look at it** | Double-click `index.html`, or `standalone/feeds-the-good.html`. Either opens in any modern browser. |
-| **Send it to someone** | Send `standalone/feeds-the-good.html`. It's a single file with everything inside it. |
-| **Edit the code** | Edit `index.html`, `js/app.js` and `src/input.css`, then rebuild the CSS (see below). |
-| **Put it online** | Drag this folder onto [Netlify Drop](https://app.netlify.com/drop), or push it to GitHub Pages or Vercel. No build step is needed. |
+<img src="docs/preview.png" alt="Feeds the Good home page: a blue dog climbs out of a hole below the headline 'From Mini to Daily to Special to Nature'" width="860">
 
-To serve it locally:
+</div>
+
+## ✨ Highlights
+
+- **Shop:** filters, pack sizes, product pages, and a cart with promo codes and a free-delivery bar
+- **Checkout:** three steps, with UPI, card or cash on delivery
+- **Receipt:** a cute paper slip that prints out of a little printer, with order tracking
+- **Feel:** friendly mascots, a pinned "How it works" story and gentle motion that respects *reduce motion*
+- **Simple:** no frameworks and no backend. Runs from a folder, even offline.
+
+## 🚀 Quick start
 
 ```bash
-npx serve .          # or: python3 -m http.server 8080
+npx serve .        # then open http://localhost:3000
 ```
 
----
+Or just open `index.html` in a browser. To share the whole site as **one file**, send `standalone/feeds-the-good.html`.
 
-## Pages and routes
+## 🗺️ Pages
 
-The site is a single-page app. Each "page" is a view with its own address, so the browser's Back button and deep links work.
-
-| Page | How to reach it | Address |
-|---|---|---|
-| **Home / hero** | Opens by default | `index.html` |
-| **Pets** (Dogs / Cats / Other pets / Clinics tabs) | Scroll, or the floating menu → Pets | `#pets` |
-| **Food range** (filters, sizes, add to bowl) | Floating menu → Food | `#range` |
-| **How it works** (pinned scroll story) | Hero → Services, or the menu | `#how` |
-| **FAQ** | Menu → FAQ | `#faq` |
-| **Product page – Mini Bites** | Click a food card, the Dog Foods menu, a headline word or a footer link | `#product/mini` |
-| **Product page – Daily Bowl** | Same | `#product/daily` |
-| **Product page – Special Care** | Same | `#product/special` |
-| **Product page – Nature Raw** | Same | `#product/nature` |
-| **Cart** ("Your bowl") | Cart button (floating menu, or the round button on phones) | panel |
-| **Orders** (past receipts) | Cart → Orders tab | panel |
-| **Checkout** (Details → Payment → Review) | Cart → Checkout, or Buy now | full-screen view |
-| **Receipt** (printable slip) | After paying, or Orders → tap an order | full-screen view |
-| **Plan picker** | Hero → Get Started | pop-up |
-
----
-
-## Features
-
-**Shop and orders**
-- Product pages with pack sizes (1 kg / 3 kg, showing the saving), quantity, Add to bowl, Buy now, and tabs for Ingredients, Feeding guide and Nutrition. Phones get a sticky "Add to bowl" bar.
-- Cart with a free-delivery progress bar (free over ₹999), size switching, quantity steppers, **Undo** on remove, a "Pairs well with" suggestion and promo codes (`WOOF15`, `PAWS10`).
-- Three-step checkout with friendly validation, delivery day and time slots, and "Remember my details". Payment can be UPI, card (with a live card preview) or cash on delivery.
-- A paper-slip receipt that "prints" out of a little printer, with a PAID / Pay on delivery stamp, barcode, delivery tracker, **Print / save as PDF** and copy order number.
-- Cart, promo code, saved details and order history are kept in `localStorage`, so they survive a page refresh.
-
-**Interactions (kept calm and minimal)**
-- A quick, one-time hero entrance, then everything stays still unless you interact with it.
-- A floating menu that highlights the section you're in, plus a thin scroll progress bar.
-- A pinned "How it works" section: your scrolling plays out its three steps.
-- Soft hover states, and content that fades gently into view as you scroll.
-- Fully responsive from 320 px phones to wide screens, keyboard accessible, and respects the "reduce motion" setting.
-
-> ⚠️ **The payment is a demo.** No real payment is taken. Card details never leave the page and are never saved (the receipt shows only the last 4 digits). To take real orders, connect a payment provider (e.g. Razorpay or Stripe) and a backend.
-
----
-
-## Project structure
-
-```
-feeds-the-good/
-├── index.html                 ← markup for every page and view
-├── css/styles.css             ← compiled Tailwind and custom styles (ready to use)
-├── js/app.js                  ← all behaviour: cart, checkout, receipt, animations…
-├── assets/
-│   ├── images/                ← every illustration as an SVG (dog, fox, bags, icons…)
-│   └── fonts/                 ← Patrick Hand (SIL Open Font License)
-├── src/input.css              ← Tailwind source (edit this, then rebuild)
-├── tailwind.config.js         ← colours, fonts, shadows
-├── package.json               ← build scripts
-└── standalone/
-    └── feeds-the-good.html    ← the whole site in ONE file (images, font, CSS, JS inlined)
-```
-
----
-
-## Editing
-
-| To change… | Look in `js/app.js` for… |
+| Page | File |
 |---|---|
-| Product names, prices, badges, colours | `const PRODUCTS = [` |
-| Product page details (ingredients, nutrition, feeding guide) | `const DETAILS = {` |
-| Promo codes | `const PROMOS = {` |
-| Free-delivery threshold and delivery fee | `const FREE_AT = 999, SHIP = 49;` |
-| Pet tab slides and care tips | `const PETS = {` |
-| Ingredient list (used on product pages) | `const INGS = [` |
+| Home | `index.html` |
+| Shop | `shop.html` |
+| Product | `product.html?p=daily` |
+| Cart | `cart.html` |
+| Checkout and receipt | `checkout.html` |
+| About | `about.html` |
 
-Brand colours live in `tailwind.config.js`: `brand` is orange, `mint` is green, `sky` is light blue and `ink` is the dark text colour.
+## 🛠️ Editing
 
-### Rebuilding the CSS (only if you add or change Tailwind classes)
+All six pages are generated from one template, so edit the sources, not the built pages:
+
+| Change | Where |
+|---|---|
+| Markup and text | `src/template.html` |
+| Styles | `src/input.css` |
+| Behaviour, products, prices, promo codes | `js/app.js` |
+| Colours and fonts | `tailwind.config.js` |
+
+Then rebuild:
 
 ```bash
 npm install
-npm run build        # one-off build → css/styles.css
-npm run dev          # rebuilds automatically while you edit
+npm run build                # pages + css/styles.css
+node build-standalone.js     # optional: the single-file copy
 ```
 
-Requires Node 16 or newer. Changes to `js/app.js` or to text in `index.html` don't need a rebuild.
+## 🎨 Design
 
-### Clearing saved data
+| | |
+|---|---|
+| **Fonts** | Fredoka (headings) and Nunito (text), self-hosted |
+| **Colours** | ink `#1B2230` · brand `#2A8C5F` · mint `#A6E39A` · sky `#ABDDF6` |
 
-Saved data lives in these `localStorage` keys: `ftg_cart`, `ftg_promo`, `ftg_orders` and `ftg_details`. To reset, open DevTools → Application → Local Storage and delete them, or run `localStorage.clear()` in the console.
+## 📁 Structure
 
----
+```
+├── src/            template.html + input.css (edit these)
+├── js/app.js       all behaviour
+├── css/            built styles
+├── assets/         SVG illustrations and fonts
+├── standalone/     the whole site in one HTML file
+└── *.html          built pages
+```
 
-## Browser support
+## 📝 Notes
 
-Recent versions of Chrome, Edge, Safari and Firefox, on desktop and mobile.
+- **Payments are a demo.** Nothing is charged and card details are never stored. Connect a provider such as Razorpay or Stripe, plus a backend, before taking real orders.
+- Cart, orders and saved details live in `localStorage` (`ftg_*` keys). Run `localStorage.clear()` to reset.
+- Prices, promo codes, nutrition figures and FAQ answers are placeholders.
+- Fonts are under the SIL Open Font License (see `assets/fonts/`). Illustrations are original to this project.
 
-## Credits and licences
-
-- Typeface: **Patrick Hand** by Patrick Wagesreiter, under the SIL Open Font License 1.1 (see `assets/fonts/`).
-- Illustrations: original SVGs made for this project.
-- Prices, promo codes, nutrition figures and FAQ answers are placeholders. Replace them before going live.
-"# Feeds-the-Good" 
+<div align="center"><sub>Made with 💚 for pets everywhere.</sub></div>
