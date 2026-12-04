@@ -111,9 +111,9 @@
     setTimeout(() => { modal.classList.add('hidden'); modal.classList.remove('flex'); lastFocus && lastFocus.focus(); }, 250);
   }
   $$('[data-close]', modal).forEach(el => el.addEventListener('click', closeModal));
+  $$('[data-open-plans]').forEach(b => b.addEventListener('click', () => openModal()));
   $$('.plan').forEach(p => p.addEventListener('click', () => pick(p.dataset.plan)));
   cont.addEventListener('click', () => { closeModal(); });
-  $('#modalCalc').addEventListener('click', e => { e.preventDefault(); closeModal(); setTimeout(() => $('#calculator').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }), 260); });
   modal.addEventListener('keydown', e => {
     if (e.key !== 'Tab') return;
     const f = $$('button:not([disabled])', panel), first = f[0], last = f[f.length - 1];
@@ -167,7 +167,7 @@
     dogs: ['Shop dog food', 'shop.html?f=dog', null],
     cats: ['Shop cat food', 'shop.html?f=cat', null],
     other: ['Shop rabbit food', 'shop.html?f=rabbit', null],
-    clinics: ['Get clinic offers', '#join', 'Join the list below and we will send clinic offers'],
+    clinics: ['Find out more', '#faq', null],
   };
 
   function renderDots() {
@@ -344,51 +344,7 @@
   const PLAN_TO_ID = { Mini: 'mini', Daily: 'daily', Special: 'special', Nature: 'nature' };
   cont.addEventListener('click', () => { if (chosen) addToCart(PLAN_TO_ID[chosen]); }, true);
 
-  /* ============ Portion calculator ============ */
-  const calc = { weight: 12, age: 'adult', activity: 'normal' };
-  const AGE = { puppy: 2.5, adult: 1.6, senior: 1.3 }, ACT = { lazy: 0.85, normal: 1, zoomies: 1.3 };
-  const KCAL_PER_G = 3.6;
-  const weightEl = $('#dogWeight');
-  function animateNum(el, to, suffix = '') {
-    const from = Number(el.dataset.v || 0); el.dataset.v = to;
-    if (reduce) { el.textContent = to + suffix; return; }
-    const t0 = performance.now(), dur = 450;
-    const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(from + (to - from) * e) + suffix; if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  }
-  function updateCalc() {
-    const kcal = 70 * Math.pow(calc.weight, 0.75) * AGE[calc.age] * ACT[calc.activity];
-    const grams = Math.round(kcal / KCAL_PER_G / 5) * 5;
-    animateNum($('#gramsOut'), grams);
-    $('#kcalOut').textContent = `≈ ${Math.round(kcal)} kcal · ${(grams / 100).toFixed(1)} cups`;
-    const meals = calc.age === 'puppy' ? 3 : 2;
-    $('#mealAm').textContent = Math.round(grams / meals) + ' g';
-    $('#mealPm').textContent = Math.round(grams / meals) + ' g' + (meals === 3 ? ' ×2' : '');
-    $('#weightOut').textContent = calc.weight + ' kg';
-    const pct = (calc.weight - 1) / 59 * 100;
-    weightEl.style.setProperty('--fill', pct + '%');
-    const reco = calc.age === 'puppy' ? 'mini' : calc.age === 'senior' ? 'special' : calc.activity === 'zoomies' ? 'nature' : 'daily';
-    const p = byId(reco);
-    if ($('#recoName').textContent !== p.name) {
-      const im = $('#recoImg'); im.classList.remove('pop'); void im.offsetWidth; im.classList.add('pop');
-    }
-    $('#recoName').textContent = p.name; $('#recoImg').src = p.img; $('#recoImg').alt = p.name + ' bag';
-    $('#recoAdd').dataset.id = reco;
-  }
-  weightEl.addEventListener('input', () => { calc.weight = Number(weightEl.value); updateCalc(); });
-  $$('.seg').forEach(g => $$('button', g).forEach(b => b.addEventListener('click', () => {
-    calc[g.dataset.group] = b.dataset.v;
-    $$('button', g).forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b); });
-    updateCalc();
-  })));
-  $('#dogName').addEventListener('input', e => {
-    const n = e.target.value.trim() || 'your dog';
-    $('#calcNameOut').textContent = n; $('#calcNameOut2').textContent = n;
-  });
-  $('#recoAdd').addEventListener('click', e => { addToCart(e.currentTarget.dataset.id); flyToCart($('#recoImg')); });
-  updateCalc();
-
-  /* ============ Ingredients ============ */
+  /* ============ Ingredients (used on product pages) ============ */
   const INGS = [
     { k: 'chicken', name: 'Chicken', tag: 'Lean protein', pct: 32, text: 'Builds strong muscles and keeps them active all day.', img: 'assets/images/ing-chicken.svg' },
     { k: 'salmon', name: 'Salmon', tag: 'Omega-3', pct: 12, text: 'Healthy fats for a soft, shiny coat and happy joints.', img: 'assets/images/ing-salmon.svg' },
@@ -397,24 +353,6 @@
     { k: 'peas', name: 'Peas', tag: 'Slow energy', pct: 8, text: 'Plant protein and steady energy for long walks.', img: 'assets/images/ing-peas.svg' },
     { k: 'berries', name: 'Blueberries', tag: 'Antioxidants', pct: 3, text: 'Rich in antioxidants that help older pets stay healthy.', img: 'assets/images/ing-berries.svg' },
   ];
-  const ingWrap = $('#ingButtons');
-  ingWrap.innerHTML = INGS.map((g, i) => {
-    const a = (i / INGS.length) * Math.PI * 2 - Math.PI / 2, r = 42;
-    return `<button type="button" role="tab" class="ing" data-i="${i}" aria-selected="${i === 0}" aria-label="${g.name}"
-      style="left:${50 + Math.cos(a) * r}%;top:${50 + Math.sin(a) * r}%;animation-delay:${i * .4}s"><img src="${g.img}" alt=""></button>`;
-  }).join('');
-  function selectIng(i) {
-    const g = INGS[i];
-    $$('.ing', ingWrap).forEach((b, k) => b.setAttribute('aria-selected', k === i));
-    const panel = $('#ingPanel'); panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap');
-    $('#ingImg').src = g.img; $('#ingName').textContent = g.name; $('#ingTag').textContent = g.tag;
-    $('#ingText').textContent = g.text; $('#ingPct').textContent = g.pct; $('#ingBar').style.width = Math.max(g.pct * 2.5, 8) + '%';
-  }
-  $$('.ing', ingWrap).forEach(b => {
-    b.addEventListener('click', () => selectIng(Number(b.dataset.i)));
-    b.addEventListener('mouseenter', () => selectIng(Number(b.dataset.i)));
-  });
-  selectIng(0);
 
   /* ===================== SHOP: storage, cart, product view, checkout, receipt ===================== */
   const PAGE = document.body.dataset.page || 'home';   // home | shop | product | cart | checkout
@@ -689,10 +627,9 @@
       return;
     }
     if (t === 'ing') body.innerHTML = `<div class="flex flex-wrap gap-3">${d.ings.map(k => { const g = ING_BY_K[k]; return `<span class="ing-chip"><img src="${g.img}" alt=""><span><b>${g.name}</b><small>${g.tag}</small></span></span>`; }).join('')}</div><p class="text-[18px] text-body/70 mt-4">Plus vitamins and minerals. No fillers, no artificial colours, flavours or preservatives.</p>`;
-    if (t === 'feed') body.innerHTML = `<table class="feed-table"><thead><tr><th>Dog’s weight</th><th>Per day</th></tr></thead><tbody>${d.feed.map(([w, g]) => `<tr><td>${w}</td><td>${g}</td></tr>`).join('')}</tbody></table><p class="text-[17px] text-muted mt-3">Split into two meals.${byId(pvState.id).pets.includes('dog') ? ' Use the <a href="#calculator" class="underline hover:text-brand" data-close-pv>portion calculator</a> for a closer guide.' : ''}</p>`;
+    if (t === 'feed') body.innerHTML = `<table class="feed-table"><thead><tr><th>Dog’s weight</th><th>Per day</th></tr></thead><tbody>${d.feed.map(([w, g]) => `<tr><td>${w}</td><td>${g}</td></tr>`).join('')}</tbody></table><p class="text-[17px] text-muted mt-3">Split into two meals.</p>`;
     if (t === 'nut') body.innerHTML = `<div class="space-y-3 max-w-[460px]">${Object.entries(d.nut).map(([k, v]) => `<div><div class="flex justify-between text-[19px]"><span>${k}</span><span>${v}%</span></div><div class="h-2.5 rounded-full bg-[#EEF1F4] mt-1 overflow-hidden"><div class="nut-bar h-full rounded-full" style="--w:${v * 2.5}%"></div></div></div>`).join('')}</div>`;
     body.classList.remove('swap'); void body.offsetWidth; body.classList.add('swap');
-    const cl = $('[data-close-pv]', body); cl && cl.addEventListener('click', e => { e.preventDefault(); go('index.html#calculator'); });
   }
   $$('[data-ptab]', pv).forEach(b => b.addEventListener('click', () => pvTab(b.dataset.ptab)));
   $('#pvMinus').addEventListener('click', () => { pvState.qty = Math.max(1, pvState.qty - 1); pvUpdate(); });
@@ -880,7 +817,7 @@
     $('#rcMeta').innerHTML = row('Order', o.no) + row('Date', new Date(o.at).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' })) + row('For', o.name) + row('Paid via', o.payLabel);
     $('#rcItems').innerHTML = o.items.map(l => { const p = byId(l.id); return `<li class="flex justify-between gap-3 text-[18px]"><span><span class="inline-block w-2.5 h-2.5 rounded-full mr-2 align-middle" style="background:${p.bg};box-shadow:inset 0 0 0 2px rgba(27,34,48,.15)"></span>${p.name} <span class="text-muted">${szTxt(l.size)} × ${l.qty}</span></span><span>${rupee(p.price[l.size] * l.qty)}</span></li>`; }).join('');
     $('#rcTotals').innerHTML = row('Subtotal', rupee(o.sub)) + (o.disc ? row(`Discount (${o.promo})`, '−' + rupee(o.disc)) : '') + row('Delivery', o.ship ? rupee(o.ship) : 'Free') +
-      `<div class="flex justify-between text-[28px] pt-2"><dt>Total</dt><dd>${rupee(o.total)}</dd></div>`;
+      `<div class="slip-total"><dt>Total</dt><dd>${rupee(o.total)}</dd></div>`;
     const stamp = $('#rcStamp'); stamp.classList.toggle('cod', o.pay === 'cod'); $('span', stamp).textContent = o.pay === 'cod' ? 'PAY ON DELIVERY' : 'PAID';
     $('#rcArrive').innerHTML = `Arriving <b class="font-normal text-brand">${fmtDay(o.deliver)}</b><br><span class="text-muted">${o.slot}</span>`;
     $('#rcNo2').textContent = o.no;
@@ -1027,21 +964,6 @@
       $$('.faq-q').forEach(o => o.setAttribute('aria-expanded', 'false'));
       q.setAttribute('aria-expanded', open);
     });
-  });
-
-  /* ============ Newsletter ============ */
-  $('#joinForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const input = $('#joinEmail'), msg = $('#joinMsg');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(input.value.trim())) {
-      msg.textContent = 'Hmm, that email looks a little off. Mind checking it?';
-      msg.className = 'mt-3 text-[18px] min-h-[27px] text-[#C2412D]';
-      input.classList.add('shake'); setTimeout(() => input.classList.remove('shake'), 500);
-      input.focus(); return;
-    }
-    msg.innerHTML = `<span class="inline-flex items-center gap-2"><span class="toast-ic !bg-ink">${ICONS.mail}</span>Thanks for signing up! Your 15% code is on its way.</span>`;
-    msg.className = 'mt-3 text-[18px] min-h-[27px] text-ink';
-    input.value = '';
   });
 
   /* ============ Misc: back to top, scroll reveal, nav links ============ */

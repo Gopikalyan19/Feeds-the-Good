@@ -7,9 +7,9 @@ module.exports = {
         brand: '#2A8C5F', mint: '#A6E39A', mintDark: '#86D178', sky: '#ABDDF6',
       },
       fontFamily: {
-        sans: ['"Patrick Hand"', '"Chalkboard SE"', '"Comic Neue"', 'cursive'],
-        serif: ['"Patrick Hand"', 'cursive'],
-        hand: ['"Patrick Hand"', '"Chalkboard SE"', '"Comic Neue"', 'cursive'],
+        sans: ['Nunito', 'ui-rounded', '"Segoe UI"', 'system-ui', 'sans-serif'],
+        serif: ['Fredoka', 'ui-rounded', '"Segoe UI"', 'system-ui', 'sans-serif'],
+        hand: ['Fredoka', 'ui-rounded', '"Segoe UI"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         card: '0 50px 80px -40px rgba(120,155,185,.35)',

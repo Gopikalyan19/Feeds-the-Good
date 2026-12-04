@@ -31,10 +31,7 @@ The site is a single-page app. Each "page" is a view with its own address, so th
 | **Pets** (Dogs / Cats / Other pets / Clinics tabs) | Scroll, or the floating menu → Pets | `#pets` |
 | **Food range** (filters, sizes, add to bowl) | Floating menu → Food | `#range` |
 | **How it works** (pinned scroll story) | Hero → Services, or the menu | `#how` |
-| **Portion calculator** | Menu → Portions | `#calculator` |
-| **Ingredients** ("What's in the bowl") | Menu → Ingredients, or hero → Natural ↗ | `#bowl` |
 | **FAQ** | Menu → FAQ | `#faq` |
-| **Newsletter** | Scroll | `#join` |
 | **Product page – Mini Bites** | Click a food card, the Dog Foods menu, a headline word or a footer link | `#product/mini` |
 | **Product page – Daily Bowl** | Same | `#product/daily` |
 | **Product page – Special Care** | Same | `#product/special` |
@@ -95,8 +92,7 @@ feeds-the-good/
 | Promo codes | `const PROMOS = {` |
 | Free-delivery threshold and delivery fee | `const FREE_AT = 999, SHIP = 49;` |
 | Pet tab slides and care tips | `const PETS = {` |
-| Ingredients section | `const INGS = [` |
-| Portion calculator maths | `function updateCalc()` |
+| Ingredient list (used on product pages) | `const INGS = [` |
 
 Brand colours live in `tailwind.config.js`: `brand` is orange, `mint` is green, `sky` is light blue and `ink` is the dark text colour.
 

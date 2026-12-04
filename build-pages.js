@@ -14,17 +14,16 @@ const TITLE = {
   about: 'Our story — Feeds the Good',
 };
 // which page each section lives on, and what each page shows
-const HOME_OF = { pets: 'home', shopTeaser: 'home', how: 'home', calculator: 'home', bowl: 'home', faq: 'home', join: 'home', range: 'shop', about: 'about' };
+const HOME_OF = { pets: 'home', shopTeaser: 'home', how: 'home', faq: 'home', range: 'shop', help: 'shop', about: 'about' };
 const SHOW = {
-  home: ['marquee', 'frame', 'pets', 'shopTeaser', 'how', 'calculator', 'bowl', 'faq', 'join', 'footer'],
-  shop: ['marquee', 'range', 'footer'],
+  home: ['frame', 'pets', 'shopTeaser', 'how', 'faq', 'footer'],
+  shop: ['marquee', 'range', 'help', 'footer'],
   product: [], cart: [], checkout: [],
   about: ['about', 'footer'],
 };
 const BLOCKS = {
   frame: '<div id="frame"', marquee: '<div class="overflow-hidden py-3 -my-3">', footer: '<footer ',
-  pets: '<section id="pets"', shopTeaser: '<section id="shopTeaser"', how: '<section id="how"', calculator: '<section id="calculator"',
-  bowl: '<section id="bowl"', faq: '<section id="faq"', join: '<section id="join"', range: '<section id="range"', about: '<section id="about"',
+  pets: '<section id="pets"', shopTeaser: '<section id="shopTeaser"', how: '<section id="how"', faq: '<section id="faq"', range: '<section id="range"', help: '<section id="help"', about: '<section id="about"',
 };
 
 for (const page of Object.keys(FILE)) {
